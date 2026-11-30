@@ -3,7 +3,7 @@
     "title": "Image Paper Hub",
     "subtitle": "图像相关论文收集（多级分类，含 arXiv / 代码 / 项目链接）",
     "description": "参考会议论文清单的章节式结构，按大类和子类整理图像超分、恢复增强、生成编辑、3D视觉、医学影像、多模态等方向论文。",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "categories": [
     {
@@ -516912,6 +516912,1878 @@
       "links": {
         "paper": "https://doi.org/10.3389/fcimb.2026.2004639",
         "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7125503074",
+      "title": "SplatBus: A Gaussian Splatting Viewer Framework via GPU Interprocess Communication",
+      "authors": "Yinghan Xu, Théo Morales, John Dingliana",
+      "venue": "SIGGRAPH Asia Art Gallery",
+      "publication": "SIGGRAPH Asia Art Gallery",
+      "published_date": "2026-11-30",
+      "citation_count": 2,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1145/3829339.3847851",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36088v1",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "authors": "Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suit",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36088v1",
+        "arxiv": "https://arxiv.org/abs/2611.36088v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36084v1",
+      "title": "QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers",
+      "authors": "Junzhao Huang, Tai Yu, Yiming Zhou, Zhenhua Xu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36084v1",
+        "arxiv": "https://arxiv.org/abs/2611.36084v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36077v1",
+      "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
+      "authors": "Dingyu Zhang, Jiaxin Qi, Yan Cui, Jinli Ou et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the inde",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36077v1",
+        "arxiv": "https://arxiv.org/abs/2611.36077v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36075v1",
+      "title": "Underdraw: Curve-Space Completion for Amodal Image Vectorization",
+      "authors": "Mengnan Jiang, Eva Heckert, Michele Franco Adesso, Antonio Haas et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Image vectorization converts raster images into editable vector graphics, yet conventional methods often reproduce only what is visible: shapes cut by a foreground layer stay cut, and the cut shows as soon as that layer is moved. Some recent approaches recover",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36075v1",
+        "arxiv": "https://arxiv.org/abs/2611.36075v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36074v1",
+      "title": "SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning",
+      "authors": "Huaijie Wang, De Cheng, Jie Li, Nannan Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Real-world vision--language applications require multimodal large language models to continually adapt to new domains and instruction requirements. Multimodal continual instruction tuning must preserve both visual understanding and adherence to earlier instruc",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36074v1",
+        "arxiv": "https://arxiv.org/abs/2611.36074v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36058v1",
+      "title": "GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains",
+      "authors": "Shufan Cheng, Huatao Shang, Liang Yin, Jiaxuan Fang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Optical imagery and digital surface models (DSMs) provide complementary appearance and geometric cues for remote sensing semantic segmentation. In practice, pixel-wise labels are costly and cover only a few regions, so segmentation trained on labeled regions h",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36058v1",
+        "arxiv": "https://arxiv.org/abs/2611.36058v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36056v1",
+      "title": "CORE: Cayley-Parameterized Rotating Embeddings for Object Discovery",
+      "authors": "Despoina Touska, Pascal Cerfontaine",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Inspired by the brain's use of neural synchrony for object binding, synchrony-based neural networks provide a promising framework for Object-Centric Learning (OCL). Recent architectures such as Rotating Features (RF) extend synchrony-based representations beyo",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36056v1",
+        "arxiv": "https://arxiv.org/abs/2611.36056v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36048v1",
+      "title": "VASP: Visual-anchored Agent for Scientific Poster Generation",
+      "authors": "Huihan Wang, Jiatian Chen, Yiming Li, Siyuan Zhang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Scientific poster generation condenses a paper into a single page, where visual evidence must remain legible and clearly support the paper's central claims. Existing approaches exhibit two mismatches: a layout mismatch, in which text arrangements or templates ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36048v1",
+        "arxiv": "https://arxiv.org/abs/2611.36048v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36047v1",
+      "title": "From Class-Centric to Joint Class-Property Modeling in CLIP-Based Continual Learning",
+      "authors": "Zhiming Xu, Huiyu Yi, Baile Xu, Furao Shen et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Although CLIP-based continual learning has achieved promising performance, existing methods primarily focus on continual class prediction from inputs, largely overlooking the explicit prediction of properties that characterize objects at different granularitie",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36047v1",
+        "arxiv": "https://arxiv.org/abs/2611.36047v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36040v1",
+      "title": "SVD-Fusion CAM: Spatially Resolved Gradient Weighting and Resolution-Aware Fusion for Class Activation Maps",
+      "authors": "Newsha Shahbodaghkhan, Maryam Amirmazlaghani, Mohammad Rahmati, Mansoor Rezghi",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Gradient-based Class Activation Mapping (CAM) methods such as Grad-CAM weight each feature map by the spatial average of its gradient. We show that this average is a projection onto a fixed spatial direction, the uniform vector, and we prove that the resulting",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36040v1",
+        "arxiv": "https://arxiv.org/abs/2611.36040v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36039v1",
+      "title": "Clinical Reports Are Not Image Captions",
+      "authors": "Ömer Faruk Durugöl, Jiayi Wang, Teodora Spasojevic, Hadrien Reynaud et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Vision-language models for 3D computed tomography (CT) learn from scans paired with radiology reports, yet most treat the report, whole or in pieces, as a caption. A report is closer to a checklist: it states dozens of findings, many of them negative, each in ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36039v1",
+        "arxiv": "https://arxiv.org/abs/2611.36039v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36037v1",
+      "title": "From Story to Staging: 3D Figures, Camera, and Light References Learned from Film",
+      "authors": "Yunge Wen, George Xi Wang, Chengze Li",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Composing multi-person scenes requires translating narrative relationships, actions, and emotions into spatial arrangements, poses, camera viewpoints, and lighting. Existing generation methods either offer limited geometric control or require artists to specif",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36037v1",
+        "arxiv": "https://arxiv.org/abs/2611.36037v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36032v1",
+      "title": "CHORD: Learned Chunk-Conditioned Watermarking for Autoregressive Image Generation",
+      "authors": "Zheyu Fu, Leyi Pan, Ruchang Yao, Lijie Wen",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Autoregressive (AR) image generators sample discrete vector-quantized (VQ) tokens, where watermarks bias logits toward a greenlist and verify images by scoring re-encoded tokens. Yet content-preserving edits alter 10% to 96% of recovered tokens. This token dri",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36032v1",
+        "arxiv": "https://arxiv.org/abs/2611.36032v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36000v1",
+      "title": "Identity-Conditioned Video Retrieval from Reference Photos and Descriptions",
+      "authors": "Anas Filali Razzouki, Killian Steunou, Khalil Guetari, Thomas Kling et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Retrieving video shots in which specific people, identified by reference photos, perform particular actions requires jointly reasoning about identity and action. While existing person-centric retrieval benchmarks focus on single-person queries, retrieving inte",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36000v1",
+        "arxiv": "https://arxiv.org/abs/2611.36000v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-35983v1",
+      "title": "Task-Conditioned 3D U-Nets via Hypernetworks for Data-Scarce Medical Segmentation",
+      "authors": "Luca Hagen, Johanna P. Müller, Moritz Gmeiner, Bernhard Kainz",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Training 3D segmentation models typically requires extensive expert annotation, which is costly and often unavailable for rare or low-prevalence pathologies. We propose a hypernetwork-based framework that amortises the prediction of parameters for compact 3D U",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.35983v1",
+        "arxiv": "https://arxiv.org/abs/2611.35983v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-35978v1",
+      "title": "NibbleFlow: Sign-Exponent-Mantissa Refinement for 4-Bit Optical Flow",
+      "authors": "Xiao'ao Song, Chahat Deep Singh",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Accurate optical flow relies on iterative refinement, yet the edge accelerators that small robots and other devices on batteries carry execute only static integer graphs and often leave just 4 bits per weight. Under this constraint, iterative networks lose muc",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.35978v1",
+        "arxiv": "https://arxiv.org/abs/2611.35978v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-35961v1",
+      "title": "SLUSH: Spatially Consistent 3D Lung Shape Reconstruction from Unaligned 2D Clinical X-Ray",
+      "authors": "Martin Rath, Fabian Bongratz, Christian Wachinger",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Reconstructing 3D anatomical structures from routine 2D X-rays has high potential to improve access to precise volumetric and shape-based assessments for treatment planning and diagnosis. However, real-world translation of existing methods is constrained by th",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.35961v1",
+        "arxiv": "https://arxiv.org/abs/2611.35961v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240532666",
+      "title": "A hybrid convolutional backbone-transformer model for medical deepfake detection and adversarial defense",
+      "authors": "K S Krupa, Kiran Yarehalli Chandrappa",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5657-5666",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240560383",
+      "title": "Geodesic hybrid Markov models on manifolds for reproducible three-dimensional facial expression recognition",
+      "authors": "Driss Naji, Kamal Elhattab, Abdelkbir Ouisaadane",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5206-5213",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w4415100192",
+      "title": "Motion Anything: Condition Guided Masking for Motion Generation",
+      "authors": "Zeyu Zhang, Yiran Wang, Wei Mao, Danning Li et al.",
+      "venue": "SIGGRAPH Asia Art Gallery",
+      "publication": "SIGGRAPH Asia Art Gallery",
+      "published_date": "2026-11-30",
+      "citation_count": 51,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1145/3829339.3847866",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w4416949833",
+      "title": "BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation",
+      "authors": "Zeyu Zhang, Jinyuan Mao, Shuning Chang, Yuanyu He et al.",
+      "venue": "SIGGRAPH Asia Art Gallery",
+      "publication": "SIGGRAPH Asia Art Gallery",
+      "published_date": "2026-11-30",
+      "citation_count": 22,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1145/3829339.3847836",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36030v1",
+      "title": "Do Feature Attributions Need Generative Flows? A Theoretical and Empirical Reality Check",
+      "authors": "Emre Kavak, Christian Wachinger",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "Integrated Gradients (IG) rests on a principled axiomatic foundation, yet its standard black-baseline straight-line formulation suffers from baseline blindness and out-of-distribution artifacts. Recent work replaces simple IG with curved trajectories from diff",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36030v1",
+        "arxiv": "https://arxiv.org/abs/2611.36030v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240534525",
+      "title": "Scientometrics of artificial intelligence in radiology: current and future directions",
+      "authors": "Ikram Gouri, Amine Dehbi, Rachid Dehbi",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5001-5015",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-35977v1",
+      "title": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
+      "authors": "Rafael Sterzinger, Robert Sablatnig",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "A deployed system meets new parts, objects, and domains faster than they can be labeled and trained for. Naturally, few-shot segmentation lends itself as a solution: the target is specified at inference time from a few annotated images instead. Since the emerg",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.35977v1",
+        "arxiv": "https://arxiv.org/abs/2611.35977v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240544293",
+      "title": "Product design evaluation using vision language models and ergonomic knowledge",
+      "authors": "Xin Wei, Pingping Hao",
+      "venue": "Discover Artificial Intelligence",
+      "publication": "Discover Artificial Intelligence",
+      "published_date": "2026-11-28",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-vlm",
+      "tags": [
+        "Medical VLM",
+        "Reliability",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1007/s44163-026-02853-1",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240220331",
+      "title": "Consistency of evaluation: a measure of explicit temporal-direction fidelity in AI-generated follow-up chest radiograph reports",
+      "authors": "Wookyung Kim, Hanbin Ko, Youngmin Kim, Geonhee Lee et al.",
+      "venue": "Scientific Reports",
+      "publication": "Scientific Reports",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-vlm",
+      "tags": [
+        "Medical VLM",
+        "Reliability",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41598-026-79744-z",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240545936",
+      "title": "An efficient low-complexity CNN–VGG16 architecture for fast brain tumor detection",
+      "authors": "Vani Hiregoud, S. Gowthami",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5260-5269",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240241766",
+      "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction",
+      "authors": "Shuiqing LIU, Xingyu Wan, Nan Li, Wuchen Yang et al.",
+      "venue": "International Journal of Biological Sciences",
+      "publication": "International Journal of Biological Sciences",
+      "published_date": "2026-11-28",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.7150/ijbs.130783",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240211643",
+      "title": "A Virtual Vascular Intervention Training System Based on Position-Based Dynamics and Electromagnetic Tracking",
+      "authors": "Zhaoju Zhu, Linghui Cai, Peiwen Huang, 林裕峰 et al.",
+      "venue": "Medical Engineering & Physics",
+      "publication": "Medical Engineering & Physics",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1088/1873-4030/aec778",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-35962v1",
+      "title": "Deep Dive into Identity and Cloth-Aware Modeling: Review of Techniques and Datasets for 2D-to-3D Human Reconstruction",
+      "authors": "Gulraiz Khan, Kevin Pimbblet, Kenneth Y. Wertheim",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "3D human reconstruction from 2D images has become a growing field and has attracted re searchers from many disciplines. 3D reconstruction has wide applications in multimedia, gaming, medical, and education. Advances in facial landmark detection, pose estimatio",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.35962v1",
+        "arxiv": "https://arxiv.org/abs/2611.35962v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240530158",
+      "title": "Ensemble method for lung parenchyma segmentation from a computed tomography image",
+      "authors": "R Asharani, M. V. Chidananda Murthy",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5464-5473",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240556261",
+      "title": "Instance segmentation of parasitic eggs in microscopic images using Cascade Mask R-CNN",
+      "authors": "Danny Matthew Saputra, Muhammad Azka Faridi, Rizki Kurniati",
+      "venue": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+      "publication": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.12928/telkomnika.v24i6.28086",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-35966v1",
+      "title": "Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model",
+      "authors": "Bruno Sánchez-Andrade Nuño, Soumya Ranjan Mohanty, Daniel Wiesmann, Mason Grimshaw et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reusable backbone genera",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.35966v1",
+        "arxiv": "https://arxiv.org/abs/2611.35966v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240268526",
+      "title": "Towards Robust and Interpretable Machine Learning Under Distributional Uncertainty",
+      "authors": "Alexander Grote",
+      "venue": "KITopen",
+      "publication": "KITopen",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5445/ir/1000199417",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7239882326",
+      "title": "FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator",
+      "authors": "Wenkang Hu, Haoran Wang, Liu Liu, Wenchao Huang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-23",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-correspondence",
+      "tags": [
+        "Correspondence",
+        "Tracking",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.31577",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240538585",
+      "title": "Deep learning approaches for lip movement and gesture recognition in dialog generation: a comprehensive review",
+      "authors": "Mohan Aradhya, Prashanth Keshavamurthy, Preethika Preethika",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5031-5039",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240215562",
+      "title": "The Impacts of Artificial Intelligence and Cybersecurity on Cyberspace and in Addressing Digital Crimes in a Contemporary Society",
+      "authors": "Chiji Longinus Ezeji",
+      "venue": "International Journal of Business Ecosystem and Strategy (2687-2293)",
+      "publication": "International Journal of Business Ecosystem and Strategy (2687-2293)",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "multimodal",
+      "subcategory": "multimodal-safety",
+      "tags": [
+        "VLM",
+        "Safety",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.36096/ijbes.v8i7.1558",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240247247",
+      "title": "AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation",
+      "authors": "G. Manikanta, Priyanshu Kumar, Anubhav Kumar Pandey, Sujit Kumar et al.",
+      "venue": "ChemRxiv",
+      "publication": "ChemRxiv",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-embodied",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.26434/chemrxiv.15012903/v1",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240560030",
+      "title": "The first Wikidata-centric agentic artificial intelligence framework for scholarly knowledge",
+      "authors": "Kemas Rahmat Saleh Wiharja, Ariq Heritsa Maalik, Farrell Habibie Putra Haris, Prati Hutari Gani",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-driving",
+      "tags": [
+        "Autonomous Driving",
+        "World Model",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5136-5148",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240233544",
+      "title": "Digital Twin for Industrial Control: High-Fidelity Mapping, Closed-Loop Optimization, and Embodied Intelligence Evolution",
+      "authors": "Zhou Le",
+      "venue": "Journal of Computer Science and Artificial Intelligence",
+      "publication": "Journal of Computer Science and Artificial Intelligence",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-driving",
+      "tags": [
+        "Autonomous Driving",
+        "World Model",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.54097/zr6m6t65",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240251670",
+      "title": "Artificial Intelligence in Inclusive Education: A Technology-centric Systematic Review, Taxonomy, and Design Guidance System",
+      "authors": "Yunfeng Wan",
+      "venue": "UNSWorks (University of New South Wales, Sydney, Australia)",
+      "publication": "UNSWorks (University of New South Wales, Sydney, Australia)",
+      "published_date": "2026-11-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-driving",
+      "tags": [
+        "Autonomous Driving",
+        "World Model",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "http://hdl.handle.net/1959.4/109345",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240564098",
+      "title": "VeiLight-Net: a lightweight CNN architecture for real-time finger vein recognition on embedded systems",
+      "authors": "Abdelhalim Hazzem, Lahcène Ziet, Imane Kouadra, Abd-ettouab Manallah et al.",
+      "venue": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+      "publication": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-compression",
+      "tags": [
+        "Efficiency",
+        "Compression",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.12928/telkomnika.v24i6.27783",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240531473",
+      "title": "Enhanced blood cancer diagnosis using swin U net transformer segmentation and hybrid feature-based classification",
+      "authors": "Shenbagarajan Anantharajan, G. Shenbagalakshmi, Sivaganesh Anantharajan, Sheela Thavasi",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5408-5417",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240554750",
+      "title": "Hierarchical cross-scale convolutional network with dual attention for robust plant disease detection",
+      "authors": "Jayashree R, Kusuma Kumari B M",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5692-5702",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240563155",
+      "title": "Machine learning techniques for sentiment analysis classification: a comparative study",
+      "authors": "Billal El Khattabi, Hicham Omara, Adnan Souri",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5822-5837",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36732v1",
+      "title": "MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+      "authors": "Shayan Nasiriboukani, Sara Atito, Umar Marikkar, Iqra Farooq et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "Reinforcement learning (RL) with rewards from LLM judges is increasingly used to improve medical multimodal large language models (MLLMs), yet the reliability and reproducibility of these pipelines remain insufficiently examined. We identify four fundamental l",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36732v1",
+        "arxiv": "https://arxiv.org/abs/2611.36732v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36731v1",
+      "title": "W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?",
+      "authors": "Shayan Nasiriboukani, Mohammadreza Taheriboukani, Wish Suharitdamrong, Semco Jahanbin et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "Social gaze understanding goes beyond the prediction of gaze direction. It requires knowing who is looking at what and how shared attention changes among people over time. Vision Large Language Models (VLLMs) can answer such questions. However, current gaze be",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36731v1",
+        "arxiv": "https://arxiv.org/abs/2611.36731v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36719v1",
+      "title": "Environmental Impact of Hardware Usage and Replacement Practices in Local AI Training",
+      "authors": "Marta López-Rauhut, Loic Landrieu, Mathieu Aubry, Anne-Laure Ligozat",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "Improving the energy efficiency of AI workloads through next-generation hardware can reduce their environmental footprint, but producing this hardware also has significant impacts, and efficiency improvements can lead to rebound effects. Understanding the impa",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36719v1",
+        "arxiv": "https://arxiv.org/abs/2611.36719v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36715v1",
+      "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
+      "authors": "Hongze Fu, Shaolong Li, Byeongju Woo, Yunhao Luo et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "Robot manipulation often requires memory of earlier events, such as how many objects have been placed into a bin. A common memory for vision-language-action policies is a sparse set of sampled past frames. However, frames miss what happens between the sampled ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36715v1",
+        "arxiv": "https://arxiv.org/abs/2611.36715v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36699v1",
+      "title": "GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation",
+      "authors": "Saksham Singh Kushwaha, Preet Mukeshkumar Sojitra, Ahnaf Adib, Weiguo Pian et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "Recent advances in audio-visual generation have demonstrated impressive capabilities, yet large-scale, high-quality training data with reliable audio-visual correspondence remains scarce and largely inaccessible. We introduce GenAV-1.5M, an in-the-wild dataset",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36699v1",
+        "arxiv": "https://arxiv.org/abs/2611.36699v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36688v1",
+      "title": "BRIEF Parameter Analysis and the Colour Extension for Texture Classification",
+      "authors": "Qinhao Wu, Nora Al-Garaawi, Tim Morris",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "BRIEF is widely used in image matching and related fields. In this paper, we systematically analyse and adapt BRIEF for texture classification. BRIEF can be seen as a generalised version of Local Binary Pattern, which has achieved remarkable performance in tex",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36688v1",
+        "arxiv": "https://arxiv.org/abs/2611.36688v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36681v1",
+      "title": "Codec-guided Selection Cheaply Removes Redundant Frames for Video LMMs",
+      "authors": "Luca Zanella, Muhammad Ferjad Naeem, Yongqin Xian, Elisa Ricci et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "For temporal reasoning over videos, Large Multimodal Models (LMMs) commonly rely on dense sampling at a fixed frame rate. Consecutive frames are often nearly identical, yet each sampled frame adds visual tokens that the LMM must encode and attend to. While emb",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36681v1",
+        "arxiv": "https://arxiv.org/abs/2611.36681v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36668v1",
+      "title": "Closing the Perception-Report Gap in Chest CT Reporting through Autoregressive Finding Decisions",
+      "authors": "Seungho Lee, Joseph David Janizek, Eun Kyoung Hong",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "Chest CT report generators can omit abnormalities that remain recoverable from their visual representations. We close this perception-report gap by training the report decoder to make explicit finding decisions before composing the report. In decision-first ge",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36668v1",
+        "arxiv": "https://arxiv.org/abs/2611.36668v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36644v1",
+      "title": "MMPact: Autonomous Multimodal Context Compaction for LLM Agents",
+      "authors": "Feng Luo, Yang Zhang, Yujian Liu, Shiyu Chang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "LLM agents rely on context compaction to condense accumulating interaction trajectories into concise summaries for continued task execution within context limits. For multimodal agents, however, text-only summaries may discard visual details that are difficult",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36644v1",
+        "arxiv": "https://arxiv.org/abs/2611.36644v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36635v1",
+      "title": "PromitoLipi: A versatile offline dataset of handwritten Bangla words and paragraphs",
+      "authors": "Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "PromitoLipi is a publicly available offline dataset of handwritten Bangla, organized around two stages of optical character recognition: locating words on a page and recognizing the characters within them. PromitoLipi1.1 contains 80 single-page handwritten par",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36635v1",
+        "arxiv": "https://arxiv.org/abs/2611.36635v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240237680",
+      "title": "Robustness of LLM Text Watermarking: A Critical Review of Evasion Vectors and Defense Mechanisms with a Hybrid Semantic–AMR Case Study",
+      "authors": "M. Nanda Krishna, V.Sujatha Lakshmi",
+      "venue": "International journal of research and scientific innovation",
+      "publication": "International journal of research and scientific innovation",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "security",
+      "subcategory": "security-watermark",
+      "tags": [
+        "Watermark",
+        "Copyright",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.51244/ijrsi.2026.1311000060",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240221061",
+      "title": "Privacy-aware Proxy-Item Graph Learning for Federated Recommendation",
+      "authors": "Enyue Yang, Weike Pan, Dugang Liu, Qiang Yang et al.",
+      "venue": "ACM Transactions on Information Systems",
+      "publication": "ACM Transactions on Information Systems",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "security",
+      "subcategory": "security-privacy",
+      "tags": [
+        "Privacy",
+        "Security",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1145/3872168",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240552359",
+      "title": "Overview of deep learning: techniques, approaches, and applications",
+      "authors": "Hamza Rabiai, Sanae Khali Issa, Kaouthar El Fassi",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "security",
+      "subcategory": "security-robustness",
+      "tags": [
+        "Robustness",
+        "Security",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5016-5030",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36614v1",
+      "title": "LunarGloc: Direct Lunar Global Localization with Renderer in the Loop",
+      "authors": "Chee-Kheng Chng, Sarah Dickinson, Ono Tatsuharu, Marcus Märtens et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-highres",
+      "tags": [
+        "High-Resolution",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Remote sensing of the Moon's surface from orbit is vital to further our understanding of its composition and support future exploration. Advanced remote sensors however require highly accurate positioning of the Moon-orbiting spacecraft that radar tracking fro",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36614v1",
+        "arxiv": "https://arxiv.org/abs/2611.36614v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36612v1",
+      "title": "Local-Global Sparse Autoencoders for Multiscale Interpretability in Vision Models",
+      "authors": "Itay Benou, Tammy Riklin Raviv",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-highres",
+      "tags": [
+        "High-Resolution",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Visual understanding is inherently hierarchical, as high-level semantic concepts are composed of fine-grained, spatially localized components. Yet existing interpretability methods typically focus on a single feature scale, either local or global, leaving a cr",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36612v1",
+        "arxiv": "https://arxiv.org/abs/2611.36612v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36594v1",
+      "title": "Tool Pose Estimation and Tracking Needs a Helping Hand",
+      "authors": "Kuan Wei Huang, Bharath Hariharan",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-highres",
+      "tags": [
+        "High-Resolution",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Estimating the pose of a hand-held tool is particularly challenging: the hand occludes much of the tool, and the visible geometry of the tool is often insufficient to determine its 6-DoF pose due to symmetry and planar structures. Existing pose estimation meth",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36594v1",
+        "arxiv": "https://arxiv.org/abs/2611.36594v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7235942140",
+      "title": "Domain-Tuned Diffusion Super-Resolution for 4K Facial Asset Maps",
+      "authors": "Elly Akhoundi, Mathieu. Lamarre, Thibault Goyallon, Patrick Anderson et al.",
+      "venue": "SIGGRAPH Asia Art Gallery",
+      "publication": "SIGGRAPH Asia Art Gallery",
+      "published_date": "2026-11-30",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1145/3829339.3847845",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240224002",
+      "title": "Medical video analysis with deep learning: a systematic review of segmentation, classification and object detection tasks",
+      "authors": "Emre Doruk, Oktay Yıldız",
+      "venue": "Pamukkale University Journal of Engineering Sciences",
+      "publication": "Pamukkale University Journal of Engineering Sciences",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.65206/pajes.99098",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36567v1",
+      "title": "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals",
+      "authors": "Yiran Xu, Yawen Luo, Hanwen Jiang, Chongjian Ge et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Looped Transformers trade independent parameters for repeated computation, yet effective training, scaling, and performance at matched compute remain open questions. We introduce Loo-P, a pretraining recipe that combines structured residuals with hyperparamete",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36567v1",
+        "arxiv": "https://arxiv.org/abs/2611.36567v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36562v1",
+      "title": "HiT: Human Inertial Transformer",
+      "authors": "Jiawei Zhang, Yiquan Li, Chenfeng Gao, Karan Ahuja",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Inertial sensors in glasses, watches, and phones observe human motion all day, yet existing models either estimate pose from a fixed, calibrated sensor setup or map the signals directly to activity labels and text without an explicit model of the body. We pres",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36562v1",
+        "arxiv": "https://arxiv.org/abs/2611.36562v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36553v1",
+      "title": "From a Billion Poses to One: Global Registration of 2D Histology to MRI Volumes",
+      "authors": "Stefan Brandstätter, Lin Tian, Adrià Casamitjana, Alexandra G. Roberts et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Localizing 2D histological sections within 3D magnetic resonance images (MRI) could transform neuropathology and brain banking by enabling spatial population analyses on a common 3D coordinate frame. This is a challenging problem due to differences in image ap",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36553v1",
+        "arxiv": "https://arxiv.org/abs/2611.36553v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36545v1",
+      "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
+      "authors": "Ivan Kirillov, Denis Parkhomenko, Andrey Shutkin, Kirill Chernyshev et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "State-of-the-art results in multimodal generation are achieved by Latent Diffusion Models (LDM), which rely on continuous representations of source media. Such representations should carry features of original data distribution, be compact enough for later com",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36545v1",
+        "arxiv": "https://arxiv.org/abs/2611.36545v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240546722",
+      "title": "EfficientNet–generative adversarial network with improved artificial hummingbird optimization for image deblurring",
+      "authors": "Rohini Ashok Bhadane, Amol Dnyaneshwar Potgantwar",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publication": "IAES International Journal of Artificial Intelligence",
+      "published_date": "2026-12-01",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.11591/ijai.v15.i6.pp5096-5112",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240251329",
+      "title": "Deformation prior-guided deep learning for post hoc motion deblurring in single-phase cardiac computed tomography",
+      "authors": "Tatsuya Nishii, Rina Sakai, Tatsuya Saito, Toshimitsu Tanaka et al.",
+      "venue": "medRxiv",
+      "publication": "medRxiv",
+      "published_date": "2026-11-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.64898/2026.11.25.26368675",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7239857102",
+      "title": "DocPristine: Content-Aware Document Appearance Enhancement under Real-World Mixed Degradations",
+      "authors": "Zihan Huang, Junle Liu, Zhonghao Ye, Yuyi Zhang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-24",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-11-30",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.32176",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2611-36536v1",
+      "title": "MiSTR: Adaptively Mixing Spatiotemporal Resolution for Satellite Image Time Series",
+      "authors": "Tim G. Zhou, Anthony Fuller, Avery Ma, Geoff Pleiss et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-11-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "Earth Observation (EO) satellites continuously collect image time series, capturing changes and context at multiple temporal and spatial scales, from multi-year growth across whole forests, through seasonal cycles in individual crop fields, to sudden floods al",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2611.36536v1",
+        "arxiv": "https://arxiv.org/abs/2611.36536v1",
         "code": ""
       },
       "status": "??????????"
