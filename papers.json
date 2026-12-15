@@ -3,7 +3,7 @@
     "title": "Image Paper Hub",
     "subtitle": "图像相关论文收集（多级分类，含 arXiv / 代码 / 项目链接）",
     "description": "参考会议论文清单的章节式结构，按大类和子类整理图像超分、恢复增强、生成编辑、3D视觉、医学影像、多模态等方向论文。",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "categories": [
     {
@@ -554039,6 +554039,2762 @@
       "summary": "??????",
       "links": {
         "paper": "https://doi.org/10.1038/s40494-026-03154-7",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251317686",
+      "title": "Research on a Univariate 3D Mathematical Model for Computing Load Reduction of AI Agents",
+      "authors": "Deyi Li",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-13",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25141487",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252145322",
+      "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "authors": "Yueci Deng, Junhui Chen, Yulong Wu, Menghong Xie et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-11",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18550",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22951v1",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22951v1",
+        "arxiv": "https://arxiv.org/abs/2612.22951v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22942v1",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "authors": "Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its actio",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22942v1",
+        "arxiv": "https://arxiv.org/abs/2612.22942v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22925v1",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "authors": "Qi Wu, Tarasha Khurana, Deva Ramanan, Khiem Vuong",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometri",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22925v1",
+        "arxiv": "https://arxiv.org/abs/2612.22925v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22924v1",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "authors": "Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22924v1",
+        "arxiv": "https://arxiv.org/abs/2612.22924v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22915v1",
+      "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+      "authors": "Mehmet Ozan Unal, Hasan Taşkın, Metin Ertas, Isa Yildirim",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22915v1",
+        "arxiv": "https://arxiv.org/abs/2612.22915v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22913v1",
+      "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+      "authors": "Hamed Amini, Shohreh Kasaei",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The Neura",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22913v1",
+        "arxiv": "https://arxiv.org/abs/2612.22913v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22905v1",
+      "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+      "authors": "Shin-Fang Chng, Hanwen Yang, Zirui Wang, Huangying Zhan et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "World-action models (WAMs), which jointly predict robot actions and future visual observations, have emerged as a promising approach to robot manipulation. Adapting them to a new robot embodiment or task, however, often requires costly demonstrations. With one",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22905v1",
+        "arxiv": "https://arxiv.org/abs/2612.22905v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22894v1",
+      "title": "SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks",
+      "authors": "Amina Izbassar, Luis Vitor Zerkowski",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "While numerous interpretability pipelines exist to demystify Convolutional Neural Networks (CNNs), they primarily focus on static, post-hoc explanations or class-specific feature visualizations. Consequently, there remains a critical gap in tools that visually",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22894v1",
+        "arxiv": "https://arxiv.org/abs/2612.22894v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22892v1",
+      "title": "AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer",
+      "authors": "Usman Khan",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Page-level table extraction recovers every table on a document page, together with its grid structure, cell text, caption and footer. On PubTables-v2, our re-run of the previous best model's released weights (POTATR) gets 85% of tables exactly right on pages w",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22892v1",
+        "arxiv": "https://arxiv.org/abs/2612.22892v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22840v1",
+      "title": "Reins: Agentic Autonomous Driving",
+      "authors": "Ellington Kirby, Elias Ramzi, Éloi Zablocki, Monika Wysoczanska et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22840v1",
+        "arxiv": "https://arxiv.org/abs/2612.22840v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251914987",
+      "title": "STVR: Semantic teleoperation video reconstruction for low-bandwidth remote driving",
+      "authors": "Boyue Wang, Zilin Huang, Zhengyang Wan, Yan Luo et al.",
+      "venue": "Journal of Intelligent and Connected Vehicles",
+      "publication": "Journal of Intelligent and Connected Vehicles",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-depth",
+      "tags": [
+        "Depth",
+        "Geometry",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.26599/jicv.2026.9210121",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252034035",
+      "title": "Melon petiole segmentation and cutting-point localization for leaf removal using DES-YOLO",
+      "authors": "Fengyang Xu, Haibo Lin, Yujie Chen",
+      "venue": "Frontiers in Plant Science",
+      "publication": "Frontiers in Plant Science",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-depth",
+      "tags": [
+        "Depth",
+        "Geometry",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/fpls.2026.2025416",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7223063801",
+      "title": "AI-based differential diagnosis of neurodegenerative diseases using structural MRI: A systematic review",
+      "authors": "Eloi Navet, Rémi Giraud, Boris Mansencal, Andrew Zamai et al.",
+      "venue": "Imaging Neuroscience",
+      "publication": "Imaging Neuroscience",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1162/imag.a.1448",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251886321",
+      "title": "A GeoAI Dataset for Deep-Learning-Based Optical-SAR Image Registration",
+      "authors": "Jin-Woo Yu, Jin-Young Jung, Kwang‐Jae Lee, Deok-In Kim et al.",
+      "venue": "GEO DATA",
+      "publication": "GEO DATA",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.22761/gd.2026.0069",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252085025",
+      "title": "Three-dimensional point cloud semantic segmentation and phenotypic analysis of maize seedlings under red and blue laser supplemental lighting",
+      "authors": "Shuai Huang, Ye Zhao, Tingchao Wang, Helong Yu et al.",
+      "venue": "Frontiers in Plant Science",
+      "publication": "Frontiers in Plant Science",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/fpls.2026.2026095",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22765v1",
+      "title": "Procedural VFX Generation with AI Agents",
+      "authors": "Yuekun Dai, Weifeng Chen, Yijun Li, Xinyu Gong et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integratio",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22765v1",
+        "arxiv": "https://arxiv.org/abs/2612.22765v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22760v1",
+      "title": "RelScan: Open-Vocabulary Object Relations for 3D Scans with Query-Time Semantic Cracking",
+      "authors": "Soham Pahari, Mohammad Farukh Hashmi, M. Srinivas",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "3D scans of rooms, buildings, and streets are now collected at scale, and users want to ask them questions such as \"which chairs are near a whiteboard\". Existing open-vocabulary 3D methods store a feature vector per point or per object and answer a question by",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22760v1",
+        "arxiv": "https://arxiv.org/abs/2612.22760v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22742v1",
+      "title": "HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining",
+      "authors": "Yuhan Chen, Wenxuan Yu, Kunyang Huang, Guofa Li et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Single-image deraining aims to remove rain streaks of varying shapes and orientations while preserving scene textures and structural details. However, existing methods rely primarily on implicit feature representations and often struggle to capture both the ge",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22742v1",
+        "arxiv": "https://arxiv.org/abs/2612.22742v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7224562273",
+      "title": "LLM Agent-Based Task Synthesis Framework with Environment-Grounded Scoring for Training Text-to-BIM Agents",
+      "authors": "Eunbeen Kim, Jonghwa Shim, Hwang Junha, Hwang Eenjun",
+      "venue": "Research Square",
+      "publication": "Research Square",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-image",
+      "tags": [
+        "Generation",
+        "Image Editing",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.21203/rs.3.rs-11837950/v1",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7240646398",
+      "title": "Vision-led wildfire detection with swarms of uncrewed aerial vehicles",
+      "authors": "A. Shrikhande, J. Bray, G. Tzoumas, Y. Shi et al.",
+      "venue": "Frontiers in Robotics and AI",
+      "publication": "Frontiers in Robotics and AI",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-image",
+      "tags": [
+        "Generation",
+        "Image Editing",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/frobt.2026.1883394",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251468600",
+      "title": "Automatic Indonesian Sign Language (BISINDO) generation for deaf education: a critical review of corpora, gloss-free text-to-pose models and evaluation practice",
+      "authors": "Yogi Yunefri, Rizki Novendra, Nisaul Hasanah",
+      "venue": "Journal of Research Innovation and Strategies for Education (RISE)",
+      "publication": "Journal of Research Innovation and Strategies for Education (RISE)",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-video",
+      "tags": [
+        "Video Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.70148/rise.v3i6.13",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251753385",
+      "title": "Intelligent sensors via triboelectrification for chemical identification",
+      "authors": "The Khanh Lai, Duy Van Nguyen, Thien Hoang, Ngan Khanh Chau et al.",
+      "venue": "Communications Materials",
+      "publication": "Communications Materials",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-video",
+      "tags": [
+        "Video Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s43246-026-01447-9",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251769416",
+      "title": "The Perspective of Slovenian Art Teachers on the Rise of AI Art",
+      "authors": "Lovro Pinter, Jurij Selan",
+      "venue": "Revija za elementarno izobraževanje",
+      "publication": "Revija za elementarno izobraževanje",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-video",
+      "tags": [
+        "Video Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.18690/rei.5918",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252178714",
+      "title": "An interpretable multimodal perception and interaction method for emotion-adaptive embodied agents",
+      "authors": "MingYang Mao, Xianfeng Gong",
+      "venue": "Discover Computing",
+      "publication": "Discover Computing",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-video",
+      "tags": [
+        "Video Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1007/s10791-026-10885-5",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w4405933357",
+      "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+      "authors": "Zaixi Zhang, Ruofan Jin, Linlin Chao, Guangxue Xu et al.",
+      "venue": "Nature Communications",
+      "publication": "Nature Communications",
+      "published_date": "2026-12-14",
+      "citation_count": 29,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41467-026-80093-8",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7160413065",
+      "title": "Towards accurate extreme event likelihoods from diffusion model climate emulators",
+      "authors": "Peter Manshausen, Noah Brenowitz, Julius Berner, Karthik Kashinath et al.",
+      "venue": "Geoscientific model development",
+      "publication": "Geoscientific model development",
+      "published_date": "2026-12-14",
+      "citation_count": 3,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5194/gmd-19-11801-2026",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7203675608",
+      "title": "Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories",
+      "authors": "Jonas Hänseroth, Christian Dreßler",
+      "venue": "Journal of Chemical Information and Modeling",
+      "publication": "Journal of Chemical Information and Modeling",
+      "published_date": "2026-12-14",
+      "citation_count": 4,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1021/acs.jcim.6c02807",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7204856546",
+      "title": "Biophysical model-based deep learning denoising for stabilized IMPULSED dMRI microenvironment parameter fitting",
+      "authors": "Wen Li, Yan Dai, Arely Perez Rodriguez, Todd Anthony Aguilera et al.",
+      "venue": "Physics in Medicine and Biology",
+      "publication": "Physics in Medicine and Biology",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1088/1361-6560/aec759",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251035885",
+      "title": "Testing stochastic and finite-fault inversion slip models using far-field deep-ocean tsunami observations",
+      "authors": "Hafize Başak Bayraktar, Stefano Lorito, Antonio Scala, Gaetano Festa et al.",
+      "venue": "npj natural hazards.",
+      "publication": "npj natural hazards.",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s44304-026-00312-6",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251603342",
+      "title": "Integration of in vitro and in silico methods for safety evaluation of local respiratory effects following inhalation exposure to acetic acid",
+      "authors": "Vivek Patel, Nikaeta Sadekar",
+      "venue": "Frontiers in Toxicology",
+      "publication": "Frontiers in Toxicology",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/ftox.2026.1818540",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22831v1",
+      "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+      "authors": "Jasin Cekinmez, Addison J. Wu, Thomas L. Griffiths, Zhuang Liu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work to",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22831v1",
+        "arxiv": "https://arxiv.org/abs/2612.22831v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22772v1",
+      "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+      "authors": "Zichong Meng, Zeyu Han, Huaizu Jiang",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22772v1",
+        "arxiv": "https://arxiv.org/abs/2612.22772v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251122005",
+      "title": "AI-Powered Geospatial Decision Support for Disaster Assessment Using Satellite Imagery: A Comprehensive Survey",
+      "authors": "Aashish Chamle, Piyush Khade, Rushikesh Lagad, Vishal Khilari et al.",
+      "venue": "Iconic Research and Engineering Journals",
+      "publication": "Iconic Research and Engineering Journals",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.64388/ire1726661",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306775",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "authors": "Xu Lin, Zhifeng Shen, Weifu Fu, Jinlong Peng et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.20089",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306778",
+      "title": "Valen-Decision-1.5 Technical Report",
+      "authors": "Valen-Team",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19976",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306825",
+      "title": "Look Before You Answer: Active Evidence Seeking for Multi-Video, Multi-Stream Reasoning",
+      "authors": "Yuanhao Zou, Benjamin Planche, Zhongpai Gao, Chaoyi Zhou et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.20142",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306840",
+      "title": "CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding",
+      "authors": "Chaohong Guo, Chuming Li",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19683",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306934",
+      "title": "Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs",
+      "authors": "Chanwut Kittivorawong, Litao Hu, Zhaoning Yu, Ruixue Lian et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19674",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306979",
+      "title": "Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation",
+      "authors": "Haojie Hu, Senda Chen, Ying Shen, Lin Zhang",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19935",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252307057",
+      "title": "Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval",
+      "authors": "Eyal Stolov, Yoav Goldberg, Oren Glickman",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19826",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22795v1",
+      "title": "BEP: Enforcing Energy Budgets for Individual Sessions in Adaptive Video Streaming",
+      "authors": "Yikang Qiao, Desen Zha, Jianye Zeng, Junchen Liu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-segmentation",
+      "tags": [
+        "Medical Image",
+        "Segmentation",
+        "Auto-Fetched"
+      ],
+      "summary": "Delivering high quality of experience (QoE) within a limited energy budget is challenging for adaptive bitrate (ABR) streaming. However, fixed energy weights cannot directly constrain individual session consumption under varying network conditions. We propose ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22795v1",
+        "arxiv": "https://arxiv.org/abs/2612.22795v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252238090",
+      "title": "APPLICATION OF DEEP LEARNING-BASED IMAGE SEGMENTATION IN CROP DISEASE IDENTIFICATION: A SYSTEMATIC LITERATURE REVIEW",
+      "authors": "Zheying Zong, Qi Liu, C.Z. Zhang, Shuai WANG et al.",
+      "venue": "INMATEH Agricultural Engineering",
+      "publication": "INMATEH Agricultural Engineering",
+      "published_date": "2026-12-31",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.35633/inmateh-80-20",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w4416958096",
+      "title": "A Provably Efficient Method for Tensor Ring Decomposition and Its Applications",
+      "authors": "Han Chen, Sitan Chen, Anru R. Zhang",
+      "venue": "SIAM Journal on Mathematics of Data Science",
+      "publication": "SIAM Journal on Mathematics of Data Science",
+      "published_date": "2026-12-14",
+      "citation_count": 2,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1137/25m1826627",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7125593033",
+      "title": "Signal space beamforming: interference suppression in wearable MEG without calibration of OPM gain and geometry",
+      "authors": "Maxime Ferez, Pierre Corvilain, Odile Feys, Chiara Capparini et al.",
+      "venue": "Imaging Neuroscience",
+      "publication": "Imaging Neuroscience",
+      "published_date": "2026-12-14",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1162/imag.a.1529",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7152945943",
+      "title": "Error Entropy-Based Sparse Bayesian Learning for Noisy Underdetermined Brain Decoding",
+      "authors": "Li Yuanhao, Badong Chen, Wenjun Bai, Yasuharu Koike et al.",
+      "venue": "Journal of Neural Engineering",
+      "publication": "Journal of Neural Engineering",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1088/1741-2552/aece3d",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7220833280",
+      "title": "Arachnoid cyst and recorded chronic subdural hematoma: a retrospective cohort analysis",
+      "authors": "Peilin Zhu, Jinlong Han, Jing Yuan, Yichang Wang et al.",
+      "venue": "Frontiers in Surgery",
+      "publication": "Frontiers in Surgery",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/fsurg.2026.1985645",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251050736",
+      "title": "Methods of Biomedical Signal Processing and Neural Network Architecture Optimization for Cuffless Blood Pressure Estimation",
+      "authors": "Unknown authors",
+      "venue": "European Science",
+      "publication": "European Science",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.30890/2709-2313.2026-54-02",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251233306",
+      "title": "Rakitine Semantic Square",
+      "authors": "Valeri Rakitine",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25163847",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251630540",
+      "title": "Frequency-weighted multi-depth angular-spectrum loss for deep-learning computer-generated holography",
+      "authors": "Kai Kumano, Fan Wang, Tomoyoshi Ito, Tomoyoshi Shimobaba",
+      "venue": "Applied Physics B",
+      "publication": "Applied Physics B",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1007/s00340-026-08733-x",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22746v1",
+      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+      "authors": "Dongxu Wei, Minqing Huang, Tingguang Zhou, Hangning Zhou et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22746v1",
+        "arxiv": "https://arxiv.org/abs/2612.22746v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22726v1",
+      "title": "Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation",
+      "authors": "Geonhee Han, Youngseo Kim, Dohyun Kim, Sehwan Park et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "We propose ANCHORS, a novel framework that reintroduces explicit matching supervision into unpaired image-to-image translation. To overcome the limitations of indirect constraints like cycle-consistency, ANCHORS establishes explicit feature-space correspondenc",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22726v1",
+        "arxiv": "https://arxiv.org/abs/2612.22726v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22723v1",
+      "title": "On Persistent Socioeconomic Priors in Text-to-Image Models",
+      "authors": "Mohana Singh, Abhipsa Basu, Maya Raghunathan, R. Venkatesh Babu",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "The rapid proliferation of text-to-image (T2I) models raises significant concerns about the biases they propagate, particularly across geographic contexts. While prior work has established that these models, when conditioned on country prompts, often produce s",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22723v1",
+        "arxiv": "https://arxiv.org/abs/2612.22723v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306886",
+      "title": "Two Views, One Truth: Dual Visual Representation for Video Deepfake Detection",
+      "authors": "Ramita Chongcham, Xiatian Zhu",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-vlm",
+      "tags": [
+        "Medical VLM",
+        "Reliability",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19530",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w4416564693",
+      "title": "Population genomics of four-dimensional cardiac motion reveals non-myocyte regulatory programmes",
+      "authors": "Soodeh Kalaie, Nirmal Vadgama, Zheng Jin, Lara Curran et al.",
+      "venue": "Nature Communications",
+      "publication": "Nature Communications",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41467-026-79587-2",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251570316",
+      "title": "Disease-specific cardiac digital twins for ventricular arrhythmias in cardiomyopathies",
+      "authors": "Lucheng Xu, Fan Wu, Yanan Lv, Yumeng Liu et al.",
+      "venue": "Thoracic Radiology",
+      "publication": "Thoracic Radiology",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.thr.2026.100024",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252023827",
+      "title": "Physics-informed neural network for predicting rotation-translation coupling errors in radiotherapy patient setup",
+      "authors": "Sai Yang, Long Jin, Zhe Liu, Gao Gong et al.",
+      "venue": "Frontiers in Oncology",
+      "publication": "Frontiers in Oncology",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/fonc.2026.1968057",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7250863404",
+      "title": "Social Contract Formation Across Heterogeneous Subjects: A Bialgebraic Perspective",
+      "authors": "Wanhong HUANG",
+      "venue": "PhilPapers (PhilPapers Foundation)",
+      "publication": "PhilPapers (PhilPapers Foundation)",
+      "published_date": "2026-12-13",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://philarchive.org/rec/HUASCF",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22691v1",
+      "title": "FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation",
+      "authors": "Yicui Shi, Wenxuan Yu, Yuhan Chen, Ying Fang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "2D Gaussians offer an explicit image representation that is fast to render, but existing methods still need seconds of iterative optimization per image to reach high quality. To address this limitation, we propose FoldGI, which reaches high quality in less tha",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22691v1",
+        "arxiv": "https://arxiv.org/abs/2612.22691v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7223026442",
+      "title": "Visual Memory and Textual Alignment for Cross-Modal Few-Shot Segmentation",
+      "authors": "Tianqi Wei, Zhi Chen, Xin Yu, Scott Cameron Chapman et al.",
+      "venue": "Lecture notes in computer science",
+      "publication": "Lecture notes in computer science",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1007/978-981-92-9108-3_3",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251835326",
+      "title": "PathICL: in-context learning enables annotation-efficient segmentation of digital pathology images",
+      "authors": "Lin Li, Radha Krishnan, Tosha Shah, Marc A. Sze et al.",
+      "venue": "Scientific Reports",
+      "publication": "Scientific Reports",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41598-026-82720-2",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252043836",
+      "title": "An extension of leisure constraints theory to understand consumer behaviour in Canadian ski tourism: Insights from a declining market",
+      "authors": "Yiqi Yang, Eric W. MacIntosh, Georgia Teare",
+      "venue": "Journal of Outdoor Recreation and Tourism",
+      "publication": "Journal of Outdoor Recreation and Tourism",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.jort.2026.101142",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22751v1",
+      "title": "NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing",
+      "authors": "Yanan Wang, Tianyi Wang, Shengcai Liao, Guangyi Liu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "Face-forgery evaluation covers identity swaps made by one pipeline: a face or head is generated locally and pasted back into the real frame, leaving a compositing seam. Recent editors such as VACE and UniVideo instead regenerate the whole frame, so no seam exi",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22751v1",
+        "arxiv": "https://arxiv.org/abs/2612.22751v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7160630845",
+      "title": "A Survey on Query Processing in Vector Databases",
+      "authors": "Jiadong Xie, Yingfan Liu, Jeffrey Xu Yu",
+      "venue": "Engineering Archive (engrXiv)",
+      "publication": "Engineering Archive (engrXiv)",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.31224/7009",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-22782v1",
+      "title": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
+      "authors": "Lechen Hu, Zhengxian Chen, Maolin Wang, Zhirong Liang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-14",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "End-to-end driving planners predominantly rely on imitation learning, which implicitly entangles safety, progress, and other driving objectives within expert trajectories. Motivated by the distinct roles of safety constraints and progress optimization, we prop",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.22782v1",
+        "arxiv": "https://arxiv.org/abs/2612.22782v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306742",
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "authors": "Lin Zhang, Zhuoming Liu, Zhuoran Yu, Yue Fan et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-correspondence",
+      "tags": [
+        "Correspondence",
+        "Tracking",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19738",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252307003",
+      "title": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting",
+      "authors": "Xuanwei Chang, Fangjie Li, Ayberk Acar, Jie Ying Wu",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-correspondence",
+      "tags": [
+        "Correspondence",
+        "Tracking",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19636",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252307034",
+      "title": "MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments",
+      "authors": "Lucas B. V. de Cordova, Christopher A. A. Tatsch, Luís F. M. Quadros, Matheus G. Mateus et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-correspondence",
+      "tags": [
+        "Correspondence",
+        "Tracking",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.20047",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252307554",
+      "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+      "authors": "Howard Ji, Zheng Yang, Chongkai Gao, Boyang Deng et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-11",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-correspondence",
+      "tags": [
+        "Correspondence",
+        "Tracking",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19475",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7250267810",
+      "title": "50 Years of Pattern Recognition: The History and Future of the FAU Pattern Recognition Lab",
+      "authors": "Heinrich Niemann, Joachim Hornegger, Andreas Maier, Julian Oelhaf",
+      "venue": "Lecture notes in computer science",
+      "publication": "Lecture notes in computer science",
+      "published_date": "2026-12-10",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-correspondence",
+      "tags": [
+        "Correspondence",
+        "Tracking",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1007/978-3-032-43539-2",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252083619",
+      "title": "Rewilding Language(s): Ecosomatic Practices to Restore Biophilic Relations Between Bodies andTerritories Living Glossary Laboratories for Nature-Based Transformation",
+      "authors": "Elizabeth Barraguan-Porras, Daniela Barraguan-Porras, Maria Andrea Barraguan-Porras",
+      "venue": "OpenAlex",
+      "publication": "OpenAlex",
+      "published_date": "2026-12-31",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.61440/jesar.2026.v4.226",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7127476841",
+      "title": "Bipolar physical reservoir computing for intrinsic processing of signed temporal signals",
+      "authors": "Ruiqi Chen, Yading Yi, Ao Shi, Siyuan Chen et al.",
+      "venue": "Nature Communications",
+      "publication": "Nature Communications",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41467-026-80374-2",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7250725381",
+      "title": "MY VOICE IS UNIQUE! Understanding the Experiences of Black Students in Choral Music Education",
+      "authors": "Tania Nicole Williams-Sutherland",
+      "venue": "SocArXiv (OSF Preprints)",
+      "publication": "SocArXiv (OSF Preprints)",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.31235/osf.io/yt3vx",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251657664",
+      "title": "Oculomotor deficits in ADHD concentrate in inhibitory control: evidence, methods, and clinical translation",
+      "authors": "Andres Carrasco, Kelly Carrasco",
+      "venue": "Frontiers in Child and Adolescent Psychiatry",
+      "publication": "Frontiers in Child and Adolescent Psychiatry",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "multimodal",
+      "subcategory": "multimodal-reasoning",
+      "tags": [
+        "VLM",
+        "Reasoning",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/frcha.2026.1983649",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252307213",
+      "title": "Decision Models as Safety Judges for LLM Agents: An Empirical Study",
+      "authors": "Yuchen Chen, Jiawei Shen, Yuan Xiao, Quanjun Zhang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "multimodal",
+      "subcategory": "multimodal-safety",
+      "tags": [
+        "VLM",
+        "Safety",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19660",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251673839",
+      "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+      "authors": "Chih Yang, Jia-Hong Wang, Jiahao Peng, Yu‐Lin Tsai et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-11",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "multimodal",
+      "subcategory": "multimodal-safety",
+      "tags": [
+        "VLM",
+        "Safety",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18611",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7250915972",
+      "title": "Mind, Body, and Mental Life: Fifty-Seven Questions Answered from the Immanent Metaphysics",
+      "authors": "Forrest Landry",
+      "venue": "OpenAlex",
+      "publication": "OpenAlex",
+      "published_date": "2026-12-13",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-embodied",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.67291/asjh3601",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251308788",
+      "title": "Whether AGI Is Built: A Guide in Questions and Answers to Twenty Books on Why AGI Cannot Be Made Safe",
+      "authors": "Forrest Landry",
+      "venue": "OpenAlex",
+      "publication": "OpenAlex",
+      "published_date": "2026-12-13",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-embodied",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.67291/bjkp5192",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252306930",
+      "title": "VERA-3D: When Should an Agent Revise Its 3D Object Memory?",
+      "authors": "R. Wang, Jingwei Qi, Xiqing Guo",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-embodied",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19952",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7134907438",
+      "title": "Multi-Model Approach for Autonomous Driving: A Comprehensive Study on Traffic Sign, Vehicle, and Lane Detection and Behavioral Cloning",
+      "authors": "Kanishkha Jaisankar, Pranav Mothabhau Pawar, Diana Susan Joseph, Raja Muthalagu et al.",
+      "venue": "Journal of Mobile Multimedia",
+      "publication": "Journal of Mobile Multimedia",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-driving",
+      "tags": [
+        "Autonomous Driving",
+        "World Model",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.13052/jmm1550-4646.2253",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251268495",
+      "title": "Medicine That Factors Itself Out: What Technology Does to Human Life, and How It Could Be Used Well",
+      "authors": "Forrest Landry",
+      "venue": "OpenAlex",
+      "publication": "OpenAlex",
+      "published_date": "2026-12-13",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-driving",
+      "tags": [
+        "Autonomous Driving",
+        "World Model",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.67291/kuqt2877",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252276498",
+      "title": "Measuring and Enhancing Interpersonal Synchrony and Team Flow in Virtual Teams: Evidence from an AI-Driven Applied Neuroscience Intervention",
+      "authors": "Mannino Michael, Erwin Valencia, Steven Kotler, Shijia Geng et al.",
+      "venue": "Research Square",
+      "publication": "Research Square",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.21203/rs.3.rs-11431816/v1",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7250744282",
+      "title": "Feminist Philosophy of Pre-Manifestural Creation: Care Ethics and Aesthetic Membranes Under the Symbolic Crisis",
+      "authors": "Wanhong HUANG",
+      "venue": "PhilPapers (PhilPapers Foundation)",
+      "publication": "PhilPapers (PhilPapers Foundation)",
+      "published_date": "2026-12-13",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://philarchive.org/rec/HUAFPO",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7250845671",
+      "title": "Funding Work Without Precedent: Patronage, pitching and stewardship without corruption",
+      "authors": "Forrest Landry",
+      "venue": "OpenAlex",
+      "publication": "OpenAlex",
+      "published_date": "2026-12-13",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.67291/spha1450",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7250852097",
+      "title": "Computing Handbook",
+      "authors": "Juan Diego Vicente Gabancho",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-13",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25148672",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251768284",
+      "title": "An explainable multimodal deep learning framework for Parkinson's disease recognition using behavioral video, turning-in-place video and speech",
+      "authors": "Suresh Sankaranarayanan, Rajkumar Rajavel, Dhanushree Dhanaraj, Sharmila Banu Sheik Imam et al.",
+      "venue": "Frontiers in Medicine",
+      "publication": "Frontiers in Medicine",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-compression",
+      "tags": [
+        "Efficiency",
+        "Compression",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/fmed.2026.2017624",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w4415254050",
+      "title": "TraceHiding: Scalable Machine Unlearning for Mobility Data",
+      "authors": "Ali Faraji, Manos Papagelis",
+      "venue": "ACM Transactions on Spatial Algorithms and Systems",
+      "publication": "ACM Transactions on Spatial Algorithms and Systems",
+      "published_date": "2026-12-14",
+      "citation_count": 3,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1145/3874550",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7153983360",
+      "title": "Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments",
+      "authors": "Xingyu Shao, Zhiqiang Yan, Liangzheng Sun, Mengfan He et al.",
+      "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "publication": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "published_date": "2026-12-14",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.isprsjprs.2026.11.045",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7165375029",
+      "title": "Query-Aware Routing for Filtered Approximate Nearest Neighbors Search",
+      "authors": "Qianqian Xiong, Mengxuan Zhang",
+      "venue": "Lecture notes in computer science",
+      "publication": "Lecture notes in computer science",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1007/978-981-92-9108-3_1",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251977621",
+      "title": "Deep learning-based physical-layer channel estimation for UAV-assisted 5G IoT communication systems",
+      "authors": "Junjia Wen",
+      "venue": "Frontiers in Physics",
+      "publication": "Frontiers in Physics",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-inference",
+      "tags": [
+        "Inference",
+        "Efficiency",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/fphy.2026.2003790",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251961922",
+      "title": "‘Crooked Joe’ and ‘Witch Hunts’: Populist Victimhood and Negative Labeling on Truth Social in Trump’s New York Civil Fraud Case",
+      "authors": "Quang T. Phan, Tram T. M. Nguyen",
+      "venue": "OpenAlex",
+      "publication": "OpenAlex",
+      "published_date": "2026-12-31",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "security",
+      "subcategory": "security-robustness",
+      "tags": [
+        "Robustness",
+        "Security",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.60149/udxe6872",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252383086",
+      "title": "A Review of Testing Methods for Adversarial Attacks and Defenses in Image Recognition Models",
+      "authors": "Haoan Xu",
+      "venue": "CPS Digital Library - Series of Conferences",
+      "publication": "CPS Digital Library - Series of Conferences",
+      "published_date": "2026-12-31",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "security",
+      "subcategory": "security-robustness",
+      "tags": [
+        "Robustness",
+        "Security",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://seriesofconference.com/index.php/SCJ/article/view/843",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251781830",
+      "title": "Challenges and Opportunities in Low-Resolution Micro-Expression Recognition: Toward Interpretable and Deployable MER Systems",
+      "authors": "Vadada Samruth Patnaik, E. Ranjith Kumar, K. Jayanth Chakravarthy, Y. Sreenivas et al.",
+      "venue": "CRC Press eBooks",
+      "publication": "CRC Press eBooks",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1201/9781042049844-76",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251353123",
+      "title": "SUN'IY INTELLEKT ALGORITMLARI ASOSIDA RAQAMLI TASVIRLAR SIFATINI YAXSHILASH USULLARI",
+      "authors": "Korabayev Eldor Alijonovich, Sarvinoz Nosirjon qizi Akramova",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-13",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25142786",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251974328",
+      "title": "Compact Crack Skeletal Graph Vectorization via Learned Structural-Node Localization for Engineering Analysis",
+      "authors": "Qingyu Xian, Weiqin Jiao, Liao Jian",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-11",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18799",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7136573812",
+      "title": "SkeleRGB-Net: toward real-time behavior recognition in rail scenes via adaptive skeletal-RGB stream fusion",
+      "authors": "Xinlei Zhao, Dongyang Li, Peng Zhang, Weimin Lei et al.",
+      "venue": "Journal of Real-Time Image Processing",
+      "publication": "Journal of Real-Time Image Processing",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-attention",
+      "tags": [
+        "Super-Resolution",
+        "Attention",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1007/s11554-026-02020-w",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251669842",
+      "title": "Steel Surface Defect Detection with a Lightweight RT-DETR",
+      "authors": "Shuai Zhang, Qiuyan Wang, Yang Yan, Hanning Chen et al.",
+      "venue": "Algorithms",
+      "publication": "Algorithms",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-attention",
+      "tags": [
+        "Super-Resolution",
+        "Attention",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3390/a19121106",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252044911",
+      "title": "Single-image versus reference-guided super-resolution configurations for Sentinel-2 land cover semantic segmentation: a multi-sensor, task-based evaluation",
+      "authors": "Raffi Satya Nugraha, Ruli Andaru",
+      "venue": "Frontiers in Earth Science",
+      "publication": "Frontiers in Earth Science",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-attention",
+      "tags": [
+        "Super-Resolution",
+        "Attention",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/feart.2026.1983076",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252047134",
+      "title": "MetaDC-INR: meta-learned context decoupling in implicit neural representations for photography retouching transfer",
+      "authors": "Furkan Kınlı",
+      "venue": "Scientific Reports",
+      "publication": "Scientific Reports",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-attention",
+      "tags": [
+        "Super-Resolution",
+        "Attention",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41598-026-80240-7",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252193493",
+      "title": "Learning Single-Cell Connectomes by Bridging Anatomy and Dynamics",
+      "authors": "Longxiao Yuan, Yina Wei, Changliang Guo, Liangyi Chen et al.",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "publication": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-attention",
+      "tags": [
+        "Super-Resolution",
+        "Attention",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.64898/2026.12.08.772462",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7252307871",
+      "title": "Fidelity-Aware Diffusion for All-in-One Image Restoration",
+      "authors": "Yan-Ting Chen, Yu-Syuan Xu, Hao-Wei Chen, Hsien-Kai Kuo et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-12",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19565",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251033118",
+      "title": "Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement",
+      "authors": "Vatsala Sharma, Suyash P. Awate",
+      "venue": "The Journal of Machine Learning for Biomedical Imaging",
+      "publication": "The Journal of Machine Learning for Biomedical Imaging",
+      "published_date": "2026-12-11",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.59275/j.melba.2026-84cc",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251845623",
+      "title": "Extracellular vesicle-derived ADSCs alleviate spiral ganglion neuron apoptosis and senescence in ARHL mice by inhibiting endoplasmic reticulum stress",
+      "authors": "Yanan Li, Huan Yin, M.C. An, Huấn Cao et al.",
+      "venue": "Frontiers in Neuroscience",
+      "publication": "Frontiers in Neuroscience",
+      "published_date": "2026-12-14",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3389/fnins.2026.1971467",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251012484",
+      "title": "Topological Defects and Soft-Matter Disclinations in Value Circulation Beyond Ideal Crystals",
+      "authors": "Wanhong HUANG",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-13",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://zenodo.org/records/25157215",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7251050342",
+      "title": "Groups of Five: The Practice of Small-Group Process, from Random Rooms to Healing",
+      "authors": "Forrest Landry",
+      "venue": "OpenAlex",
+      "publication": "OpenAlex",
+      "published_date": "2026-12-13",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-15",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.67291/whya2613",
         "arxiv": "",
         "code": ""
       },
