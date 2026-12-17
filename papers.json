@@ -3,7 +3,7 @@
     "title": "Image Paper Hub",
     "subtitle": "图像相关论文收集（多级分类，含 arXiv / 代码 / 项目链接）",
     "description": "参考会议论文清单的章节式结构，按大类和子类整理图像超分、恢复增强、生成编辑、3D视觉、医学影像、多模态等方向论文。",
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "categories": [
     {
@@ -560566,6 +560566,1072 @@
       "links": {
         "paper": "https://doi.org/10.3389/fneur.2026.2001758",
         "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25825v1",
+      "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+      "authors": "Yusei Koen, Taiki Miyanishi, Yuta Oshima, Shu Morikuni et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Vision-Language-Action (VLA) models perform strongly across diverse language-conditioned manipulation tasks but remain sensitive to camera viewpoint changes. Recent 3D-aware augmentation methods address this challenge by generating observations from novel view",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25825v1",
+        "arxiv": "https://arxiv.org/abs/2612.25825v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25821v1",
+      "title": "It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation",
+      "authors": "Jayaraman J. Thiagarajan, Rushil Anirudh, Mahima Chaudhary",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with convolutional networks (CNNs), and a generalist matches domain s",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25821v1",
+        "arxiv": "https://arxiv.org/abs/2612.25821v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25817v1",
+      "title": "Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration",
+      "authors": "Hanxing Chi, Zhenyao Wu, Xinyi Wu, Yu Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Scene Text Image Restoration (STIR) requires faithful background recovery and accurate reconstruction of fine-grained character structures. Text and background exhibit substantially different restoration demands, yet existing diffusion models allocate latent t",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25817v1",
+        "arxiv": "https://arxiv.org/abs/2612.25817v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25790v1",
+      "title": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?",
+      "authors": "Irhas Gill, Ravi Garg, Mahalakshmi Sabanayagam, Hemanth Saratchandran et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Recovering 3D structure from 2D landmarks without 3D supervision is fundamentally ill-posed. Classical non-rigid reconstruction methods address this ambiguity through explicit structural priors, yet modern neural 2D-to-3D lifting approaches succeed largely wit",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25790v1",
+        "arxiv": "https://arxiv.org/abs/2612.25790v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25778v1",
+      "title": "HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement",
+      "authors": "Ying Cao, Bingxue Wang, Yingying Cao, Linyao Li et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Histopathological tissue segmentation suffers from class confusion due to inter-class similarity and intra-class heterogeneity, while patch-based inference disrupts predicted tissue continuity and limits surrounding tissue context, causing cross-patch inconsis",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25778v1",
+        "arxiv": "https://arxiv.org/abs/2612.25778v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25777v1",
+      "title": "ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation",
+      "authors": "Junhao Peng, Jun Shi, Yichen Wang, Xiaodong Yue et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Computational pathology requires isolating query-specific cell nuclei -- e.g., lymphocytes inside tumor nests or malignant nuclei outside necrosis -- from H&E histology images and natural-language queries. Closed-taxonomy segmenters rely on fixed taxonomies an",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25777v1",
+        "arxiv": "https://arxiv.org/abs/2612.25777v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25768v1",
+      "title": "Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models",
+      "authors": "Haitian Zhang, Junzhe Zhou, Luxi Li, Mohan Liu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Multi-sensor vision-language models can resolve ambiguities in one sensor's observations by drawing on complementary evidence from another. Existing methods typically fuse tokens across modalities into a single representation at each location. However, this fi",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25768v1",
+        "arxiv": "https://arxiv.org/abs/2612.25768v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25765v1",
+      "title": "PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images",
+      "authors": "Jingxian Xu, Yuhao Huang, Rusi Chen, Yaofei Duan et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Accurate anatomical landmark localization in medical images is essential for quantitative clinical measurements. Although multi-stage refinement offers a promising solution to anatomical ambiguity, achieving accurate and reliable landmark correction with limit",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25765v1",
+        "arxiv": "https://arxiv.org/abs/2612.25765v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25751v1",
+      "title": "Realistic Composite Fabrics",
+      "authors": "Zixuan Lu, Zhiyong He, Dewen Guo, Xiang Feng et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Quilts, pillows and down coats are composite fabrics, i.e., shells of fabric sewn into chambers, each holding a loose and highly compressible filler. Their look comes from both materials at once, since a pressurized shell alone slumps like a balloon and a fill",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25751v1",
+        "arxiv": "https://arxiv.org/abs/2612.25751v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25749v1",
+      "title": "PhenoGen: Per-Genotype 4D Plant Generation from Reconstructed Plants",
+      "authors": "Jorge Vazquez, Alejandro Garcia, Zhongjie Ji, James Schnable et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Modern plant phenotyping focuses on identifying genotypes that optimize yield across different environments. Plant scientists capture plant scans over time and measure traits to assess each genotype, which requires reconstructing the scans to measure traits ac",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25749v1",
+        "arxiv": "https://arxiv.org/abs/2612.25749v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25705v1",
+      "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
+      "authors": "Justin Yue, Anatulya Nandi, Neda Farahmandi, Stanley Lew et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and multi-agent robotics. While decentralized C-SLAM removes the reliance on central infrastructure, existing systems typically e",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25705v1",
+        "arxiv": "https://arxiv.org/abs/2612.25705v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25695v1",
+      "title": "CourtNet: From Basketball Broadcast to Tactic Recognition",
+      "authors": "Yirong Hu, Jiayuan Rao, Yu Zhang, Zhenhua Zhao et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Reconstructing player and ball trajectories from broadcast video provides a spatial representation of basketball games for motion analysis and tactical reasoning. Yet camera changes and occlusions leave incomplete observations of play. In this work, we study t",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25695v1",
+        "arxiv": "https://arxiv.org/abs/2612.25695v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25685v1",
+      "title": "ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy",
+      "authors": "Jiawei Zhang, Xiaogang Du, Tao Lei, Tongfei Liu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Relightable endoscopic reconstruction supports simulation, augmented-reality-assisted intervention, and post-operative review. Near-field, camera-mounted illumination produces rapidly varying specular highlights on wet tissue, coupling local appearance to surf",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25685v1",
+        "arxiv": "https://arxiv.org/abs/2612.25685v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25745v1",
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "authors": "Feng Jiang, YuAn Wang, Yuntian Wang, Yue Zhang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25745v1",
+        "arxiv": "https://arxiv.org/abs/2612.25745v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25709v1",
+      "title": "ASA-Prune: Adaptive Frame Sampling and Token Allocation via Query-Frame Affinity for Video LLMs",
+      "authors": "Xifeng Xue, Xiaokang Wang, Xinke Li, Ming-Ming Cheng et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "Recent Video Large Language Models (LLMs) generate a massive number of visual tokens, making inference highly expensive. Existing pruning methods typically rely on uniform frame sampling followed by global token pruning, which ignores query relevance and frame",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25709v1",
+        "arxiv": "https://arxiv.org/abs/2612.25709v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25678v1",
+      "title": "Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators",
+      "authors": "Mahima Chaudhary, Rushil Anirudh, Jayaraman J. Thiagarajan",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "Chest CT report generators are built around ever larger language models (LMs). A state-of-the-art system, NV-Reason-CT, uses a 4.2B LM that reads every image token of the scan in its own sequence. We ask whether an LM of a few hundred million parameters can ma",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25678v1",
+        "arxiv": "https://arxiv.org/abs/2612.25678v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25664v1",
+      "title": "Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting",
+      "authors": "Sergio Levy Nobre dos Santos, Hygor Piaget Monteiro Melo, Carlos Caminha",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "Text-to-image diffusion models reproduce demographic stereotypes: asked for a nurse, they draw a woman nearly every time, and two thirds of the faces they produce are white. We show that a deterministic draw in code can mitigate this bias at the model's input,",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25664v1",
+        "arxiv": "https://arxiv.org/abs/2612.25664v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25656v1",
+      "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+      "authors": "Chaitanya Patel, Mathis Petrovich, Davis Rempe, Yufei Ye et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like ji",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25656v1",
+        "arxiv": "https://arxiv.org/abs/2612.25656v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25726v1",
+      "title": "Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning",
+      "authors": "Daniel Zhao, Jennifer Chen, Ziyu Li, Karim El-Refai et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25726v1",
+        "arxiv": "https://arxiv.org/abs/2612.25726v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25650v1",
+      "title": "Detect and Mask: A Model-Agnostic Pipeline for Artifact Robustness in H&E Whole-Slide Images",
+      "authors": "João D. S. Marques, Ana Beatriz Vieira, André Forjaz, Ashley Kiemen et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-15",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "Segmentation models are widely used in digital pathology, but they are usually trained on clean, curated data and can fail silently when whole-slide images (WSIs) contain artifacts such as tissue folds, pen markings, air bubbles or out-of-focus regions. Curren",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25650v1",
+        "arxiv": "https://arxiv.org/abs/2612.25650v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25626v1",
+      "title": "Realigning Generative Priors for Mismatched Inverse Problems",
+      "authors": "Timofey Efimov, Aswin C. Sankaranarayanan",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-15",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "Generative models have achieved remarkable success in image reconstruction, serving as strong priors for solving ill-posed inverse problems. However, most algorithms assume that the distribution captured by the generative prior is the same as the distribution ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25626v1",
+        "arxiv": "https://arxiv.org/abs/2612.25626v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25570v1",
+      "title": "A Benchmark of Knowing Unknown Things in Multi-Modal Sensor Streams",
+      "authors": "Natalie Grabowsky, Anja Delić, Robin Chan, Tobias Riedlinger et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-15",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "Reliable autonomous driving requires perception systems to recognize and consistently reason about situations that fall outside their training distribution. Such out-of-distribution (OoD) events are rare by nature, yet can be safety-critical and particularly c",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25570v1",
+        "arxiv": "https://arxiv.org/abs/2612.25570v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-25721v1",
+      "title": "Riemannian Orthogonal Residual Updates with Radial Forgetting for Deep Neural Networks",
+      "authors": "Binghao Ye, Wenjuan Li, Bing Li, Haifeng Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-correspondence",
+      "tags": [
+        "Correspondence",
+        "Tracking",
+        "Auto-Fetched"
+      ],
+      "summary": "Residual connections are fundamental to modern deep neural networks, yet their standard additive form merges the module output with the shortcut feature without considering their directional relationship. Repeated accumulation of components parallel to the sho",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.25721v1",
+        "arxiv": "https://arxiv.org/abs/2612.25721v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26353v1",
+      "title": "SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans",
+      "authors": "Dinh Nam Pham, Alexander Wißmann, Jasmin Riegel, Tobias Reichenbach et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Virtual humans are increasingly deployed across different platforms in several domains, yet little is known about how they influence the perception of audiovisual speech. We introduce SyDH, a large-scale corpus of audio-driven digital humans designed to addres",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26353v1",
+        "arxiv": "https://arxiv.org/abs/2612.26353v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26352v1",
+      "title": "Any CLUE Wheres WALDO?: Golden Circuit-Free Standard Cell Localization and Classification from Noisy IC SEM Images",
+      "authors": "Tishya Sarma Sarkar, Shivam Choudhury, Abhishek Chakraborty, Sarani Bhattacharya et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Fabless companies outsource IC fabrication to external foundries, exposing designs to malicious logic alterations, hardware Trojans, IP piracy, overproduction, counterfeiting and reverse engineering. Detecting such modifications in fabricated ICs with existing",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26352v1",
+        "arxiv": "https://arxiv.org/abs/2612.26352v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26345v1",
+      "title": "Beyond Token Counts: Efficient Video Encoding Across Tasks",
+      "authors": "Michael Dorkenwald, Guillaume Le Moing, Chris Duvarney, Ignacio Rocco et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Video encoders devote substantial computation to temporally redundant observations, but processing fewer tokens changes the features available to downstream tasks. We study token selection, feature construction, and readout training using Selective Deep Proces",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26345v1",
+        "arxiv": "https://arxiv.org/abs/2612.26345v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26339v1",
+      "title": "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
+      "authors": "Jinrang Jia, Yifeng Shi, Zhenjia Li, Mingwei Xing et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Generating diverse, renderable, and editable 3D assets from sparse observations of a single home remains challenging. Synthesized scenes often lack the explicit spatial structure needed for editing and reuse. We present PanoWorld 2.0, a framework that closes t",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26339v1",
+        "arxiv": "https://arxiv.org/abs/2612.26339v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26331v1",
+      "title": "StreamReason: Observer-Centric Streaming Reasoning over Persistent Spatial Memory",
+      "authors": "Guangyu Chen, Qiwei Liang, Shaolong Zhu, Yifan Xie et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Streaming spatial understanding requires models to accumulate scene information as video frames continuously arrive and to reason under changing observer viewpoints and temporal contexts. However, repeated observations increase redundancy in historical represe",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26331v1",
+        "arxiv": "https://arxiv.org/abs/2612.26331v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26322v1",
+      "title": "Distribution Matching for Long-tailed Dataset Distillation",
+      "authors": "Minseok Son, Inyong Koo, Changick Kim",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Dataset distillation aims to compress a large training set into a compact synthetic subset while retaining its predictive characteristics. Among dataset distillation methods, trajectory matching (TM) and distribution matching (DM) are two representative paradi",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26322v1",
+        "arxiv": "https://arxiv.org/abs/2612.26322v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26318v1",
+      "title": "Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping",
+      "authors": "Tristan Gallent, Ching Fang, Vera Sorin, Maxwell Reynolds et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Foundation models are entering radiology as general-purpose image encoders and vision-language report generators, yet they inherit confounding associations such as treating a chest tube as evidence of pneumothorax rather than pleural air itself. Standard fixes",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26318v1",
+        "arxiv": "https://arxiv.org/abs/2612.26318v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26301v1",
+      "title": "NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome",
+      "authors": "Giacomo Savazzi, Agnese Chiatti, Alberto Archetti, Eugenio Lomurno et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Scene Graph Generation (SGG) has become an important task in computer vision, with applications spanning visual understanding, image generation, and robotic action planning. Yet training data remains scarce: dense, accurate scene-graph annotation is costly to ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26301v1",
+        "arxiv": "https://arxiv.org/abs/2612.26301v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26279v1",
+      "title": "Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI",
+      "authors": "Hanyi Zhang, Zsófia Somogyiné Nagy, Weilu Chai, Johannes Haubold et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Pancreatic cancer is one of the most lethal malignancies and is usually diagnosed at an advanced stage. Pancreatic cystic lesions (PCLs), some of which can progress to pancreatic cancer, and changes of the ductal system are important imaging indicators for ear",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26279v1",
+        "arxiv": "https://arxiv.org/abs/2612.26279v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26278v1",
+      "title": "Domain-Adversarial Training Under Label Shift Can Silently Invert Out-of-Distribution Detection",
+      "authors": "Duc-Vinh Tran, Quyet-Thang Huynh",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-benchmark",
+      "tags": [
+        "Benchmark",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Domain-adversarial training (DANN) removes site and device shortcuts in medical imaging. Deployed models also carry out-of-distribution (OOD) monitors for unfamiliar inputs. We show that DANN can invert this monitor. We align ISIC 2019 (lesion-disjoint split) ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26278v1",
+        "arxiv": "https://arxiv.org/abs/2612.26278v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26268v1",
+      "title": "EviLoom: Query-Time Evidence Weaving from Multimodal Memory",
+      "authors": "Dannong Xu, Xinjiang Wang, Jinglu Wang, Zongyu Guo et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "dataset",
+      "subcategory": "dataset-highres",
+      "tags": [
+        "High-Resolution",
+        "Dataset",
+        "Auto-Fetched"
+      ],
+      "summary": "Multimodal memory systems must answer questions that arise long after their records are collected, without knowing in advance which records and details those questions will need. Existing methods prepare associations and descriptions offline, before any questi",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26268v1",
+        "arxiv": "https://arxiv.org/abs/2612.26268v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26261v1",
+      "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
+      "authors": "Hongling Pan, Ruoxuan Wang, Hao Tong, Yuhui Lin et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on scenes with no landmark, where the answer must be assembled from s",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26261v1",
+        "arxiv": "https://arxiv.org/abs/2612.26261v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26249v1",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "authors": "Junsong Zhang, Ziyang Wang, Zhijie Shen, Yinxi He et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic p",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26249v1",
+        "arxiv": "https://arxiv.org/abs/2612.26249v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26217v1",
+      "title": "Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution",
+      "authors": "Yuheng Xu, Jie Liu, Tong Lu",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Look-Up Table (LUT) based methods have emerged as a promising paradigm for efficient image super-resolution by replacing expensive convolution operations with fast memory lookups. However, the storage requirements of LUT-based models remain a critical bottlene",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26217v1",
+        "arxiv": "https://arxiv.org/abs/2612.26217v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26203v1",
+      "title": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+      "authors": "Yiming Ren, Yiran Xu, Chufan Shi, Yu Qiao et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "The prevailing route to stronger visual reasoning in vision-language models (VLMs) builds costly Chain-of-Thought corpora or curated step-by-step rationales, concentrating progress in well-resourced industry labs. We ask whether the reasoning signal already pr",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26203v1",
+        "arxiv": "https://arxiv.org/abs/2612.26203v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26227v1",
+      "title": "Spatial-temporal Attributes Enhanced Prompt Weighting and Fusion for Video Recognition",
+      "authors": "Weilin Qiu, Kaiyan Cao, Andy Jin-Hua Ma",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "Adapting large-scale vision-language models (VLMs) such as CLIP to video understanding has drawn increasing attention. Prompt tuning offers an efficient and promising way to adapt VLMs to this task. While existing methods propose to enrich textual information ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26227v1",
+        "arxiv": "https://arxiv.org/abs/2612.26227v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26257v1",
+      "title": "CertSkip-FPS: Certified Update Skipping with Fused Scale-Adaptive Execution for Exact Farthest Point Sampling",
+      "authors": "Mingfan Zhao, Wendong Mao, Zhongfeng Wang",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "Farthest point sampling (FPS) is a common downsampling operator in point-cloud networks, but it repeatedly updates the maintained nearest-sample distance for every point. As point clouds scale up, these full updates become a bottleneck for large-scene inferenc",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26257v1",
+        "arxiv": "https://arxiv.org/abs/2612.26257v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-26255v1",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "authors": "Tao Zhang, Ziqi Zhang, Zongyang Ma, Kang Rong et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-16",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.26255v1",
+        "arxiv": "https://arxiv.org/abs/2612.26255v1",
         "code": ""
       },
       "status": "??????????"
