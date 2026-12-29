@@ -3,7 +3,7 @@
     "title": "Image Paper Hub",
     "subtitle": "图像相关论文收集（多级分类，含 arXiv / 代码 / 项目链接）",
     "description": "参考会议论文清单的章节式结构，按大类和子类整理图像超分、恢复增强、生成编辑、3D视觉、医学影像、多模态等方向论文。",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "categories": [
     {
@@ -589529,6 +589529,2112 @@
       "summary": "??????",
       "links": {
         "paper": "https://doi.org/10.1016/j.dsp.2026.106705",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43013v1",
+      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "authors": "Ido Faran, Nathan S. Netanyahu, Elena Roitberg, Maxim Shoshany et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) p",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43013v1",
+        "arxiv": "https://arxiv.org/abs/2612.43013v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43007v1",
+      "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "authors": "Ziyang Mai, Yijun Li, Yifan Gong, Soo Ye Kim et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We int",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43007v1",
+        "arxiv": "https://arxiv.org/abs/2612.43007v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42992v1",
+      "title": "ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification",
+      "authors": "Faisal Ahmed",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture globa",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42992v1",
+        "arxiv": "https://arxiv.org/abs/2612.42992v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42974v1",
+      "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+      "authors": "Xiao Song, Ruiying Chen, Haonan Qin, Jianyuan Huang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuality. However, existing pipelines either verify these dimensio",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42974v1",
+        "arxiv": "https://arxiv.org/abs/2612.42974v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42952v1",
+      "title": "OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation",
+      "authors": "Shizheng Zhou, Zixun Gao, Qingyin Wang, Yitong Chen et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures. Prior methods rely on frame-only deblurring, coaxial beam splitters, or 2D alignment and generative priors to fuse monochrome ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42952v1",
+        "arxiv": "https://arxiv.org/abs/2612.42952v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42936v1",
+      "title": "RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion",
+      "authors": "Mu-Ruei Tseng, Samir Patro, Xin Li",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Audio-driven face animation has recently benefited from advances in audio-to-motion modeling and photorealistic neural rendering. However, these components are often designed in isolation, making it difficult to construct modular systems that operate under str",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42936v1",
+        "arxiv": "https://arxiv.org/abs/2612.42936v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42929v1",
+      "title": "Cross-Scene Vector Radiomap Prediction via Flow Matching over Scatterer Parameters",
+      "authors": "Yi Zhang, Wenli Li, Haiyan Fan, Bin Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "A transmitter at a new site can excite scattering modes that were barely observable during measurement. We study when measurements at existing sites suffice to predict the complex vector scattered field under new illuminations. Using a coupled vector spherical",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42929v1",
+        "arxiv": "https://arxiv.org/abs/2612.42929v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42905v1",
+      "title": "Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving",
+      "authors": "Yuang Geng, Zhongzheng Ren Zhang, Jianan Gu, Boyang Zhang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Imitation Learning for autonomous driving depends critically on high-quality expert demonstrations. However, real-world training data collection inevitably contains behavioral anomalies where visual context and human actions are mismatched (e.g., turning left ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42905v1",
+        "arxiv": "https://arxiv.org/abs/2612.42905v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42901v1",
+      "title": "Beyond Erasure: Editing Text-to-Image Diffusion Models to Generate a Concept with a Chosen Attribute",
+      "authors": "Zvika Guttman, Shimon Malnick, Ohad Fried",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "We introduce the problem of concept binding, in which the weights of a text-to-image diffusion model are edited so that a given concept has to be generated with a target attribute. For example, after binding the concept \"car\" to the target attribute \"red\", eve",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42901v1",
+        "arxiv": "https://arxiv.org/abs/2612.42901v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42894v1",
+      "title": "AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search",
+      "authors": "Tongtong Feng, Binwei Zhang, Jingyan Shi, Xin Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-3d-reconstruction",
+      "tags": [
+        "3D Vision",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "Open-world semantic-level object-goal search is an important yet challenging task for aerial agents. Existing approaches rely on spatio-semantic representations and multimodal large models to reason over historical observations but fail to maintain semantic-ob",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42894v1",
+        "arxiv": "https://arxiv.org/abs/2612.42894v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254850022",
+      "title": "EDGE-BASED MULTIMODAL FUSION MODEL FOR OBJECT AND ANOMALY DETECTION IN ADVERSE ENVIRONMENTAL CONDITIONS",
+      "authors": "Spruha More, Sachin Bhoite",
+      "venue": "Archives for Technical Sciences",
+      "publication": "Archives for Technical Sciences",
+      "published_date": "2026-12-30",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-depth",
+      "tags": [
+        "Depth",
+        "Geometry",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.70102/afts.2026.1837.159",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254794991",
+      "title": "A Decodable Failure Is Not Self-Knowledge: What Linear Probes on Frozen Feed-Forward 3D Reconstruction Models Establish About Pose-Failure Awareness, Why Pair Difficulty and Geometric Conditioning Can Open the Same Gap Over Native Confidence, and the Cross-Model Test That Would Make the Signal the Model's Own",
+      "authors": "Pranay M. Mahendrakar",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-depth",
+      "tags": [
+        "Depth",
+        "Geometry",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25671063",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254774875",
+      "title": "Reading the ray: the Light-Return Picker for single-click 3D point measurement on trained Gaussian Splatting models",
+      "authors": "Luigi Barazzetti",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-depth",
+      "tags": [
+        "Depth",
+        "Geometry",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25659677",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254834310",
+      "title": "Zero-Copy Shared-Memory Communication in Software-Defined Vehicles: A Taxonomy, Crash-Safe Lock-Free Specification, and Mixed-Criticality Isolation Analysis",
+      "authors": "Praween Kumar -",
+      "venue": "International Journal on Science and Technology",
+      "publication": "International Journal on Science and Technology",
+      "published_date": "2026-12-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.71097/ijsat.v17.i4.11797",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254795469",
+      "title": "Communal Land Tenure, Privacy, and Data Sovereignty in a Policy and Regulatory Analysis of Indonesia’s Village Information Systems",
+      "authors": "Sayed Ehsan Shamsi, Heru Permana Putra",
+      "venue": "Andalasian International Journal of Information Technology for Livelihood",
+      "publication": "Andalasian International Journal of Information Technology for Livelihood",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.25077/aijitl.v3.n2.p143-162.2026",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42890v1",
+      "title": "REMCO: Resolution-Level Matryoshka Supervision for Learnable Token Compression in Visual Document Retrieval",
+      "authors": "Zijing Cai, Yuzhe Wang, Fengbin Zhu, Wenjie Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Visual Document Retrieval (VDR) aims to retrieve relevant document pages by matching textual queries against page images. Efficient VDR requires compact representations that preserve global layout and fine-grained details. Our previous work, MURE, introduced X",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42890v1",
+        "arxiv": "https://arxiv.org/abs/2612.42890v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42853v1",
+      "title": "AnchorGen: Consistent 3D Vehicle Asset Generation from Sparse Roadside Observations",
+      "authors": "Yunong Mao, Yichen Zhang, Ruixue Zong, Miaoxin Shen et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Large, diverse libraries of realistic 3D vehicle assets support traffic scene reconstruction and autonomous driving simulation. Acquiring dense multi-view scans of individual vehicles is costly and time-consuming. Routine traffic recordings from fixed roadside",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42853v1",
+        "arxiv": "https://arxiv.org/abs/2612.42853v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42848v1",
+      "title": "Associative Memory Mergers for Flexible Visual Token Compression",
+      "authors": "Ye Liu, Sihan Yang, Ruizhe Chen, Zihan Qiu et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Visual tokenization controls both the visual detail accessible to a multimodal large language model (MLLM) and its sequence cost. Tasks demand different granularities, from coarse scene summaries to the fine local detail that small text and GUI grounding need.",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42848v1",
+        "arxiv": "https://arxiv.org/abs/2612.42848v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42838v1",
+      "title": "PalmGIR: Palm Crease Energy Guided Image Restoration Network for Blind Palmprint Recovery",
+      "authors": "Chengqin Wu, Pinxian Zeng, Jintao Wang, Bob Zhang",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Palmprints are an important biometric characteristic for identity authentication due to their uniqueness and rich structural information. However, palmprint images can be degraded by noise, motion blur, low illumination, and local occlusion during acquisition.",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42838v1",
+        "arxiv": "https://arxiv.org/abs/2612.42838v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42824v1",
+      "title": "X2V: Deformable 2D/3D Registration from Intraoperative X-ray to Volume via Motion Manifold Learning",
+      "authors": "Siddharth Mangipudi, Naren Akash, P. J. Narayanan",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "We present X2V, a method for recovering deformable respiratory motion from a single intraoperative X-ray in previously unseen patients, without per-patient models or optimization. Existing single-view methods are either patient-specific or, when trained across",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42824v1",
+        "arxiv": "https://arxiv.org/abs/2612.42824v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42818v1",
+      "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+      "authors": "Yijie Xu, Sicheng Hu, Hongyang Cheng, Meihao Fan et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Hands change the world; cameras only look at it. An egocentric world model must therefore remember not only where things are but what happened to them, such as which drawer was opened or what went into a cup, long after those objects leave the view. Most long-",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42818v1",
+        "arxiv": "https://arxiv.org/abs/2612.42818v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42813v1",
+      "title": "Scenario-Driven Post-Training of End-to-End Autonomous Driving Models via Dual-Source Trajectory Distillation",
+      "authors": "Wei Liu, Fengxiang Guo, Yonggang Liu, Fuxing Wei et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Adapting to complex traffic interactions remains challenging for vision-based end-to-end autonomous driving models. Although corrective post-training can improve planning in targeted scenarios, it may compromise previously learned behaviors. Moreover, simply i",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42813v1",
+        "arxiv": "https://arxiv.org/abs/2612.42813v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42807v1",
+      "title": "When Can Boxes Correct a Density Count? Asymmetric Correction for Open-World Object Counting",
+      "authors": "Kun Liu, Cheng Qian, Siqi Lin, Yunhao Qin et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "geometry",
+      "subcategory": "geometry-registration",
+      "tags": [
+        "Registration",
+        "3D Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Open-world counting methods either integrate a density map or count detected boxes. Density maps remain accurate in crowded scenes but do not separate individual objects, whereas detectors localize objects but miss small and crowded ones. In this paper, we stu",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42807v1",
+        "arxiv": "https://arxiv.org/abs/2612.42807v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254831285",
+      "title": "Three‐Layer Agro‐Sheeting Enhanced Agricultural Sustainability Through Synergistic Thermal Management and Water Transportation",
+      "authors": "Yannan Chen, Xuejie Yue, Dongya Yang, Fengxian Qiu et al.",
+      "venue": "Advanced Sustainable Systems",
+      "publication": "Advanced Sustainable Systems",
+      "published_date": "2026-12-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-image",
+      "tags": [
+        "Generation",
+        "Image Editing",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1002/adsu.70774",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254793451",
+      "title": "Advances in Image Recognition: A Comprehensive Review",
+      "authors": "Kanishka S, I Gobi",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-image",
+      "tags": [
+        "Generation",
+        "Image Editing",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25651579",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254808225",
+      "title": "Generative Design of Dynamic Brand Visual Identification System Based on Deep Reinforcement Learning",
+      "authors": "Yixuan Bai, Xueyao Han",
+      "venue": "Journal of Discovery Core",
+      "publication": "Journal of Discovery Core",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-video",
+      "tags": [
+        "Video Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.67541/jdc2614",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254810155",
+      "title": "Hamzah Grand Theory of Everything . Unification of All Sciences and their Equations Through the 1155-Dimensional Tensor via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(2).",
+      "authors": "Shila Jalali",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-video",
+      "tags": [
+        "Video Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25666134",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7166851756",
+      "title": "Deep learning methods for the simulation and optimization of shallow geothermal energy systems",
+      "authors": "Smajil Halilovic",
+      "venue": "Renewable and Sustainable Energy Reviews",
+      "publication": "Renewable and Sustainable Energy Reviews",
+      "published_date": "2026-12-26",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.rser.2026.117851",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7222878619",
+      "title": "Relation-Aware Graph–Hypergraph Networks for Antibody Sequence–Structure Co-Design",
+      "authors": "Jinzhu Wei, Shuijun Zhang, Hongliang Duan, Leyi Wei et al.",
+      "venue": "Bioinformatics",
+      "publication": "Bioinformatics",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1093/bioinformatics/btag972",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254802950",
+      "title": "Do low-temperature CO2 electrolyzers last five years? What published durability tests can and cannot show",
+      "authors": "Fumito Chiba",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25587777",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254803758",
+      "title": "A Multi‐View Momentum Enhanced Adversarial Attack Method Guided by Minimum Confidence Category for Transferable 3D Adversarial Examples Generation",
+      "authors": "Haoyu Chu, Qiming Lu",
+      "venue": "IET Computer Vision",
+      "publication": "IET Computer Vision",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1049/cvi2.70102",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254804624",
+      "title": "Hamzah Grand Theory of Everything . Unification of All Sciences and their Equations Through the 1155-Dimensional Tensor via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(1).",
+      "authors": "Shila Jalali",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25665137",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42892v1",
+      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "authors": "David Romero, Alexander Pondaven, Viacheslav Iablochnikov, Fabio Pizzati et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provi",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42892v1",
+        "arxiv": "https://arxiv.org/abs/2612.42892v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42877v1",
+      "title": "From Stains to RGB: Revisiting Rendering for Cell Painting Generation",
+      "authors": "Jiajun Zhu, Hamza Bchir, Jianxin You, Hanchen Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-3d",
+      "tags": [
+        "3D Generation",
+        "Diffusion",
+        "Auto-Fetched"
+      ],
+      "summary": "Generating Cell Painting images requires balancing computational cost with biological utility. To reduce training costs, some existing approaches render multichannel fluorescence images into RGB and compress them using variational autoencoders (VAEs) pretraine",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42877v1",
+        "arxiv": "https://arxiv.org/abs/2612.42877v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254810069",
+      "title": "Full-Duplex Agents: Rethinking the Agent Harness from Turns to Streams",
+      "authors": "Kechi Zhang",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25646981",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254268811",
+      "title": "Enhancing vision models with inspiration from human eye movements",
+      "authors": "Oleh Kolner",
+      "venue": "TUGraz OPEN Library (Graz University of Technology)",
+      "publication": "TUGraz OPEN Library (Graz University of Technology)",
+      "published_date": "2026-12-24",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "generation",
+      "subcategory": "generation-tokenizer",
+      "tags": [
+        "Multimodal",
+        "Tokenizer",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3217/51dfx-5qh21",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254777803",
+      "title": "We Are Infinite: Finitude, Meaning, Agency, and Legacy in the Homo Laborum Architecture",
+      "authors": "Kiyose Watanabe de Sá",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25665059",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254793685",
+      "title": "Seeing like a pig: ethics, cognition, and artificial intelligence in the assessment of animal welfare. A conceptual review with exploratory literature text mining",
+      "authors": "Giuseppe Pulina, Mondina Francesca Lunesu, Gianni Battacone, Maria Grazia Cappai",
+      "venue": "Italian Journal of Animal Science",
+      "publication": "Italian Journal of Animal Science",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1080/1828051x.2026.2783519",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254804561",
+      "title": "Astronomical Constraints on the Mahabharata Sky: A 14,000-Year DE441 Ephemeris and Multi-Recension Manuscript Audit",
+      "authors": "Vatsal Tanna, Manish Pandit",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-reconstruction",
+      "tags": [
+        "Medical Image",
+        "Reconstruction",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25657841",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254790602",
+      "title": "Artificial Intelligence-Assisted Medical Imaging: Deep Learning Applications in Early Disease Detection and Diagnostic Accuracy",
+      "authors": "Hamid Reza Hanif",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-vlm",
+      "tags": [
+        "Medical VLM",
+        "Reliability",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25649021",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254801697",
+      "title": "Hard-on-Soft Biotribology of Ti3C2-Reinforced CoCrMo Composites Against Polymers",
+      "authors": "Jan Radil, Daniel Němeček, David Nečas, Max Marian et al.",
+      "venue": "Applied Surface Science Advances",
+      "publication": "Applied Surface Science Advances",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.apsadv.2026.101144",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254809052",
+      "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment",
+      "authors": "Victor A Gaya-Martín, Sonia Tarazona, Ana Conesa",
+      "venue": "Genomics, Proteomics & Bioinformatics",
+      "publication": "Genomics, Proteomics & Bioinformatics",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1093/gpbjnl/qzag127",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254810902",
+      "title": "Zone-Wise Scan-Deviation Acceptance of Finished 3D-Printed Orthotic Insoles: A Release Protocol With Injected-Defect Ground-Truth Validation",
+      "authors": "Sen Yang",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "medical",
+      "subcategory": "medical-registration",
+      "tags": [
+        "Medical Image",
+        "Registration",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25646161",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7215022332",
+      "title": "Cilt Kanseri Lezyonlarının OtomatikTespiti ve Sınıflandırılmasında YOLOv5 veYOLOv8 Algoritmalarının Karşılaştırılması",
+      "authors": "Gamze Eltimur, Burhan Pektaş",
+      "venue": "Enginoscope",
+      "publication": "Enginoscope",
+      "published_date": "2026-12-25",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.68826/eru-enginoscope.1957052",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254844245",
+      "title": "CM-SCA: A ConvMixer-Based Spatial-Channel Attention Network for Accurate Lung Segmentation",
+      "authors": "Radius Tanone, Yos Richard Beeh, Shoffan Saifullah, Alok Kumar Sharma",
+      "venue": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+      "publication": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+      "published_date": "2026-12-25",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-segmentation",
+      "tags": [
+        "Segmentation",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.29207/resti.v10i6.7836",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42822v1",
+      "title": "FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions",
+      "authors": "Yaman Yeşilnur, Ahmet Eren Çolak, Aytaç Sekmen, Muhammet Ali Şentürk et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "Frozen vision encoders are commonly evaluated through downstream probes. In robotic manipulation, however, visual representations are typically evaluated within complete visuomotor policies, making it difficult to separate representation quality from downstrea",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42822v1",
+        "arxiv": "https://arxiv.org/abs/2612.42822v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42811v1",
+      "title": "Infrared Small Target Tracking under Arbitrary One-to-Many Separation",
+      "authors": "Fei Feng, Xiangbo Shu, Binqian Xu, Boyang Li et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "In infrared space surveillance, a single target may separate into an unknown number of child targets. We formulate and investigate the problem of arbitrary One-to-Many separation tracking for dim infrared small targets, which requires identifying separation ev",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42811v1",
+        "arxiv": "https://arxiv.org/abs/2612.42811v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-42808v1",
+      "title": "When Can You Read Me? Predicting Self-Reported Personality from Multimodal Cues Across Elicitation Tasks",
+      "authors": "Jia Li, Xinyu Li, Junhao Li, Wei Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-26",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-detection",
+      "tags": [
+        "Detection",
+        "Recognition",
+        "Auto-Fetched"
+      ],
+      "summary": "How predictable is self-reported personality from observable behavior without explicitly asking people to evaluate their own traits? We introduce CampusTraits-2K, a multimodal dataset of 2,140 participants, predominantly undergraduates. Each participant comple",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.42808v1",
+        "arxiv": "https://arxiv.org/abs/2612.42808v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254773857",
+      "title": "Multi-Agent Artificial Intelligence in Medicine: Collaborative AI Systems for Diagnosis, Treatment, and Clinical Decision-Making",
+      "authors": "Parastoo Moradjafari, Mehrdad Baratian, Nasrin Salimian, Hamed Zare et al.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25657242",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254774690",
+      "title": "Options for action and policy to conserve insects",
+      "authors": "Eliza M. Grames, Matthew Shepherd, Anna Eichert, Mariana Abarca et al.",
+      "venue": "Annals of the Entomological Society of America",
+      "publication": "Annals of the Entomological Society of America",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1093/aesa/saag047",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254790553",
+      "title": "Human Factors and Behavior Change in Road Safety",
+      "authors": "Ali Zayerzadeh",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25667310",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254792227",
+      "title": "Recursive Structural Reality: The Philosophy of Language from Zero-Point Distinction to the Self-Understanding of Reality",
+      "authors": "Rajiv Singh",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "recognition",
+      "subcategory": "recognition-special",
+      "tags": [
+        "Recognition",
+        "Human",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25666236",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7225080012",
+      "title": "How BERT-based Cross-Encoders Model Relevance in Information Retrieval?",
+      "authors": "Mathias Vast, Basile Van Cooten, Laure Soulier, Benjamin Piwowarski",
+      "venue": "ACM Transactions on Information Systems",
+      "publication": "ACM Transactions on Information Systems",
+      "published_date": "2026-12-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "multimodal",
+      "subcategory": "multimodal-reasoning",
+      "tags": [
+        "VLM",
+        "Reasoning",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1145/3875646",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254833962",
+      "title": "Machine learning applications in freshwater macroinvertebrate research: trends and multi-scale perspectives",
+      "authors": "Xiaolin Chen, Long Tuan Ho, Marie Anne Eurie Forio, Peter L.M. Goethals",
+      "venue": "Ecological Indicators",
+      "publication": "Ecological Indicators",
+      "published_date": "2026-12-27",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "multimodal",
+      "subcategory": "multimodal-reasoning",
+      "tags": [
+        "VLM",
+        "Reasoning",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.ecolind.2026.116102",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7171554856",
+      "title": "Energy Constrained Hierarchical Underwater Monitoring via Local Multi-Agent Retrieval-Augmented Generation",
+      "authors": "Mohamed Amine Janati, Laurent Gautier, Stéphane Barbot",
+      "venue": "Sensors",
+      "publication": "Sensors",
+      "published_date": "2026-12-26",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "multimodal",
+      "subcategory": "multimodal-reasoning",
+      "tags": [
+        "VLM",
+        "Reasoning",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.3390/s0004761558",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w4415275302",
+      "title": "Agency cannot be a purely quantum phenomenon",
+      "authors": "Emily Adlam, Kelvin J. McQueen, Mordecai Waegell",
+      "venue": "Studies in History and Philosophy of Science Part A",
+      "publication": "Studies in History and Philosophy of Science Part A",
+      "published_date": "2026-12-26",
+      "citation_count": 13,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-embodied",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.shpsa.2026.102277",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254801939",
+      "title": "ENDGAME Project Escape Room Design Guidelines",
+      "authors": "Miljan Milošević, Sonsoles López‐Pernas, Milos Kostic, Enrique Barra et al.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-embodied",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25657499",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254776166",
+      "title": "The Cognitive Hinterland of Artificial Intelligence: Process Asymmetry, the Data-Knowledge Gap, and Opaque Coupling",
+      "authors": "Burak Pekun",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25667389",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254790681",
+      "title": "Can Machines Think or Understand? Artificial Intelligence, Consciousness, Information, and Technological Agency",
+      "authors": "Syed Raheel Shahzad",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 1,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25650453",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254794848",
+      "title": "Towards pluralistic research directions on self-assessment in digital societies: a rejoinder to Panadero and Brown (2026)",
+      "authors": "Juuso Henrik Nieminen, Zi Yan, David J. Boud",
+      "venue": "Assessment & Evaluation in Higher Education",
+      "publication": "Assessment & Evaluation in Higher Education",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1080/02602938.2026.2783669",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254458362",
+      "title": "Genetic-Inspired Meta-Resource Governance: Sustaining Human Agency Across Heterogeneous Intelligence and Recursive Self-Improvement",
+      "authors": "Wanhong HUANG",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-25",
+      "citation_count": 2,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "robotics",
+      "subcategory": "robotics-agent",
+      "tags": [
+        "Agent",
+        "Embodied AI",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://zenodo.org/records/25619711",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254850084",
+      "title": "An Edge-AI-Enabled Remote Healthcare Monitoring Framework Using Low-Power Wireless Communication Systems",
+      "authors": "B. Nagalakshmi, D.I. Nigmatova, N. Suriya, K. V. Reshma et al.",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "publication": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "published_date": "2026-12-30",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-compression",
+      "tags": [
+        "Efficiency",
+        "Compression",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.58346/jowua.2026.i4.401",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254838362",
+      "title": "Occupancy-Aware Intelligent Energy Management Sys-tems for Smart Classrooms and University Campuses: A Review",
+      "authors": "Chethan Kumar R, Vishalkumar Guggari, Dharani Priyan, Veeresha",
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "publication": "International Journal for Research in Applied Science and Engineering Technology",
+      "published_date": "2026-12-31",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.22214/ijraset.2026.86453",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43540v1",
+      "title": "What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States",
+      "authors": "Junhao Zhang",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Two sequences of visual decisions can lead to the same answer. How often does a model answer correctly despite reporting a wrong intermediate value? We introduce a benchmark of 5,877 questions spanning photographs, Python screenshots and digital circuits. An e",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43540v1",
+        "arxiv": "https://arxiv.org/abs/2612.43540v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43536v1",
+      "title": "Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?",
+      "authors": "Xiangjie Sui, Jiansheng Ruan, Baoliang Chen",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "A frozen vision-language model can assess image quality by comparing photographs with descriptions of good and poor quality, yet its scores may overlook quality differences that its visual features capture. Can the model recover this information from its own i",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43536v1",
+        "arxiv": "https://arxiv.org/abs/2612.43536v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43522v1",
+      "title": "Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?",
+      "authors": "Dongsik Yoon, Jongeun Kim, Bogyung Park, Sukyung Kim et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Pretrained generative models are increasingly used to support robot learning, but a downstream gain does not by itself identify which component of a generation pipeline provides the benefit. We study this attribution problem in a controlled human-action recogn",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43522v1",
+        "arxiv": "https://arxiv.org/abs/2612.43522v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43506v1",
+      "title": "Min-CAM: Minimal Spatially and Spectrally Sufficient Explanations Using Classifier Activation Matching",
+      "authors": "Pirzada Suhail, Ashish Prasad, Dawar Jyoti Deka, Amit Sethi",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Vision models often learn multiple decision rules for a given input, and in many cases their predictions can be sustained by only a very small subset of the available evidence. In this paper, we introduce Min-CAM, a post-hoc framework that formulates explanati",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43506v1",
+        "arxiv": "https://arxiv.org/abs/2612.43506v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43493v1",
+      "title": "PolarityVQA: A Diagnostic Benchmark and Reliability-Aware Protocol for Multi-Object Attribute Binding in Text-to-Image Evaluation",
+      "authors": "Jihyun Yu, Mingyeong Song, Jaeyi Sung, Soomin Kim et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "VQA-based evaluation of text-to-image (T2I) models typically verifies required objects and attributes through positive probes. However, positive-only verification cannot reliably distinguish missing attributes, wrong-owner binding, cross-owner leakage, or VLM ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43493v1",
+        "arxiv": "https://arxiv.org/abs/2612.43493v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43487v1",
+      "title": "Learning to Correct Attention Output for Key-Value Cache Merging",
+      "authors": "Yiping Ji, Jiahao Zhang, Anton van den Hengel, Stephen Gould",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Merging multiple similar tokens of the key-value (KV) cache into a single slot reduces the memory requirements of large language models and their multimodal counterparts (MLLMs). However, a merged slot represents many tokens, and naively scoring it by its mean",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43487v1",
+        "arxiv": "https://arxiv.org/abs/2612.43487v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43471v1",
+      "title": "LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images",
+      "authors": "Jiahao Niu, Xuankai Zhang",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Interactive lighting design requires direct and precise control over the spatial placement and photometric properties of light sources. However, existing image editing methods struggle to translate user-specified lighting adjustments into spatially coherent an",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43471v1",
+        "arxiv": "https://arxiv.org/abs/2612.43471v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43444v1",
+      "title": "Nuisance-Controlled Learning for Robust Cloth-Changing Gait Recognition",
+      "authors": "Egene Chung, Jeongin Kim, Mingyeong Song, Jaeyi Sung et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Silhouette-based gait recognition is attractive for long-distance person identification because it suppresses RGB appearance shortcuts such as color, texture, and background. However, silhouettes remain sensitive to nuisance factors such as clothing and viewpo",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43444v1",
+        "arxiv": "https://arxiv.org/abs/2612.43444v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43436v1",
+      "title": "GRPO-MMS: A Cross-Generator Benchmark and Multi-Granularity Reward Learning for Multimodal Scam Detection",
+      "authors": "Zhengchao Huang, Wenjing Duan, Jiaran Li, Zhehan Kan et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Scammers can hide deceptive instructions in images that text-only detectors overlook. We propose GRPO-MMS (GRPO for MultiModal Scam Detection), a framework that combines Group Relative Policy Optimization (GRPO) with a composite reward to detect scams from tex",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43436v1",
+        "arxiv": "https://arxiv.org/abs/2612.43436v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43419v1",
+      "title": "GeoBridge: Geo-Registration between Ground and Aerial Images via Generative View Bridging",
+      "authors": "Luo Wang, Miaomiao Liu, Jingyi Yu, Yujiao Shi",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "efficiency",
+      "subcategory": "efficiency-optimization",
+      "tags": [
+        "Optimization",
+        "Federated",
+        "Auto-Fetched"
+      ],
+      "summary": "Estimating camera poses across aerial and ground viewpoints is a fundamental problem for robot localization and mapping in large-scale environments, where globally referenced aerial imagery and robot-centric ground observations provide complementary views of t",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43419v1",
+        "arxiv": "https://arxiv.org/abs/2612.43419v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43412v1",
+      "title": "Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction",
+      "authors": "Guangli Hu, Yayun Xiao",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "security",
+      "subcategory": "security-watermark",
+      "tags": [
+        "Watermark",
+        "Copyright",
+        "Auto-Fetched"
+      ],
+      "summary": "Feed-forward 4D reconstruction models infer scene geometry and motion from video in a single pass, yet evaluating trajectory fields densely across pixels and timestamps remains computationally expensive. We present SCLR, a training-free, plug-and-play framewor",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43412v1",
+        "arxiv": "https://arxiv.org/abs/2612.43412v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43391v1",
+      "title": "Radon partitions and chiral reconstructions: when do images of $d+2$ points come from a real scene?",
+      "authors": "Michael Werman",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "When do several images of $d+2$ corresponding points in $\\mathbb{R}^d$ admit a chiral reconstruction, one in which every point lies in front of every camera and all cameras have the handedness of physical cameras? A pinhole camera maps convex combinations of p",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43391v1",
+        "arxiv": "https://arxiv.org/abs/2612.43391v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43352v1",
+      "title": "DRF: Deterministic Residual Flow for Few-Step Pansharpening",
+      "authors": "Shiqi Cao, Shangqi Deng, Liang-Jian Deng",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Diffusion models deliver impressive pansharpening quality but remain limited by long stochastic sampling, and existing accelerators (DDIM-style solvers, residual-shifting schemes) degrade sharply once the step budget becomes small. Because pansharpening is str",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43352v1",
+        "arxiv": "https://arxiv.org/abs/2612.43352v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43347v1",
+      "title": "Context Before Aggregation: Spatially Aligned Conditioning for Ultra-High-Resolution Object Detection",
+      "authors": "Changbai Li, Sirui Li, Wenjie Cong, Yizhen Wang et al.",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "sr-super-resolution",
+      "tags": [
+        "Super-Resolution",
+        "Low-Level Vision",
+        "Auto-Fetched"
+      ],
+      "summary": "Sparse global-local detectors improve the efficiency of ultra-high-resolution (UHR) object detection by allocating high-resolution computation to a limited number of informative regions. However, global observations are primarily used for region selection and ",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43347v1",
+        "arxiv": "https://arxiv.org/abs/2612.43347v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "arxiv-2612-43340v1",
+      "title": "Source-Free Adaptive Gaze Estimation by Uncertainty Reduction",
+      "authors": "Xin Cai, Jiabei Zeng, Shiguang Shan, Xilin Chen",
+      "venue": "arXiv",
+      "publication": "arXiv",
+      "published_date": "2026-12-27",
+      "citation_count": null,
+      "citation_source": "",
+      "citation_updated": "",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-enhancement",
+      "tags": [
+        "Restoration",
+        "Enhancement",
+        "Auto-Fetched"
+      ],
+      "summary": "Gaze estimation across domains has been explored recently because the training data are usually collected under controlled conditions while the trained gaze estimators are used in nature and diverse environments. However, due to privacy and efficiency concerns",
+      "links": {
+        "paper": "https://arxiv.org/pdf/2612.43340v1",
+        "arxiv": "https://arxiv.org/abs/2612.43340v1",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254777823",
+      "title": "Effects of Er:YAG laser irradiation and remineralizing agents, alone and combined, on the microhardness, color and surface composition of demineralized enamel: An in vitro study",
+      "authors": "Ahmet EROL, Nimet Ünlü, Mehmet Semih VELİOĞLU",
+      "venue": "Next Materials",
+      "publication": "Next Materials",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.nxmate.2026.104366",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254791481",
+      "title": "Hypothesis: a gap's measured width helps restore its lost text. A method that states its confidence and can say \"I don't know\", tested on hidden passages of the Dead Sea Scrolls",
+      "authors": "Miguel Elías Flores",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-26",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.25669854",
+        "arxiv": "",
+        "code": ""
+      },
+      "status": "??????????"
+    },
+    {
+      "id": "openalex-https-openalex-org-w7254494531",
+      "title": "Physical Realization of Open Self-Evolving Languages Through Coupled Stabilizer-Dissipative Material Relays",
+      "authors": "Wanhong HUANG",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-25",
+      "citation_count": 2,
+      "citation_source": "OpenAlex",
+      "citation_updated": "2026-12-29",
+      "year": 2026,
+      "category": "sr",
+      "subcategory": "restoration-generative",
+      "tags": [
+        "Restoration",
+        "Diffusion Prior",
+        "Auto-Fetched"
+      ],
+      "summary": "??????",
+      "links": {
+        "paper": "https://zenodo.org/records/25637551",
         "arxiv": "",
         "code": ""
       },
